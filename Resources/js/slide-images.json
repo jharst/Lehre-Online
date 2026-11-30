@@ -533,20 +533,6 @@
     ],
     "keywords": []
   },
-  "tpl-heloisa": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Abelard_and_Heloise.jpeg",
-    "src-href": "https://de.wikipedia.org/wiki/Heloisa",
-    "src-title": "Abaelardus und Héloïse in einer Handschrift des Rosenromans (14. Jahrhundert)",
-    "src-label": "Das Paar in einer Handschrift des Rosenromans (14. Jhdt.).",
-    "src-size": "cover",
-    "src-position": "left",
-    "year": null,
-    "author": [
-      "Peter Abaelard",
-      "Héloïse d'Argenteuil"
-    ],
-    "keywords": []
-  },
   "tpl-tristan-2": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Joseph_Albert_-_Ludwig_und_Malwine_Schnorr_von_Carolsfeld_-_Tristan_und_Isolde%2C_1865f.jpg",
     "src-href": "https://en.wikipedia.org/wiki/Tristan_und_Isolde",
@@ -1848,5 +1834,58 @@
       "Argentinien",
       "Karte"
     ]
+  },
+  "gruenewald-kl-kreuzigung": {
+    "url": "https://www.meisterdrucke.uk/kunstwerke/1260px/Mathias_Grunewald_-_The_Small_Crucifixion_-_%28MeisterDrucke-694325%29.jpg",
+    "src-href": "https://www.nga.gov/artworks/46118-small-crucifixion",
+    "src-title": "Matthias Grünewald: Die kleine Kreuzigung (Christus am Kreuz mit Maria, Maria Magdalena und Johannes), Öl auf Holz, um 1511–20, National Gallery of Art, Washington D.C.",
+    "src-label": "Grünewald: Kleine Kreuzigung (um 1511-20)",
+    "src-size": "cover",
+    "src-position": "center",
+    "year": 1511,
+    "author": [
+      "Matthias Grünewald"
+    ],
+    "keywords": [
+      "Kreuzigung",
+      "Christus patiens",
+      "Leiden",
+      "Passion"
+    ]
+  },
+  "leighton-abelard-heloise": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Edmund_Blair_Leighton_-_Abelard_and_his_Pupil_Heloise.jpg",
+    "src-href": "https://commons.wikimedia.org/wiki/File:Edmund_Blair_Leighton_-_Abelard_and_his_Pupil_Heloise.jpg",
+    "src-title": "Edmund Blair Leighton: Abelard and his Pupil Heloise. Öl auf Leinwand, 97 × 64 cm, Privatbesitz, 1882.",
+    "src-label": "Leighton: Abelard and Heloise (1882).",
+    "src-size": "95%",
+    "src-position": "100% 40%",
+    "year": 1882,
+    "author": [
+      "Edmund Blair Leighton",
+      "Peter Abaelard",
+      "Heloisa"
+    ],
+    "keywords": [
+      "Heloisa",
+      "Abaelard",
+      "Lehren und Lieben",
+      "Präraffaeliten",
+      "Mittelalterrezeption"
+    ]
+  },
+  "tpl-heloisa": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Abelard_and_Heloise.jpeg",
+    "src-href": "https://de.wikipedia.org/wiki/Heloisa",
+    "src-title": "Abaelardus und Héloïse in einer Handschrift des Rosenromans (14. Jahrhundert)",
+    "src-label": "Das Paar in einer Handschrift des Rosenromans (14. Jhdt.).",
+    "src-size": "cover",
+    "src-position": "left",
+    "year": null,
+    "author": [
+      "Peter Abaelard",
+      "Héloïse d'Argenteuil"
+    ],
+    "keywords": []
   }
 }
