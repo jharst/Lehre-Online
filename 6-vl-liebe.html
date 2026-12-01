@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Heloisa und Abaelard</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="dist/theme/white.css" id="theme" />
+    <link rel="stylesheet" href="plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="plugin/customcontrols/style.css">
+
+
+    <link rel="stylesheet" href="Resources/css/slides-tokens.css" />
+    <link rel="stylesheet" href="Resources/css/vl-slides.css" />
+
+    <script defer src="dist/fontawesome/all.min.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="gruenewald-kl-kreuzigung" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-top-div" style="width: 55%; clip-path: none;"></div><div class="left-bottom-div" style="width: 65%"><div class="slide-subtitle-left" onclick="Reveal.getPlugins().notes.open();">
+  <span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span>
+</div>
+
+<div class="left-bottom-div" style="width: 90%; background-color: var(--vl-brand)">
+<div class="title-panel">
+<p class="slide-title-left"><span class="slide-title-left--title">Lieben, Leben, Lesen<br></span><span class="slide-title-left--subtitle">Einführung in die vergleichende Literaturgeschichte</span></p>
+<p class="slide-title-left slide-title-left--author">Dr. habil. Joachim Harst<br>Allgemeine und Vergleichende Literaturwissenschaft<br>Universität des Saarlandes</p>
+</div></div></div>
+
+<!--Bildnachweis wird durch slide-img-js befüllt -->
+<div class="right-image-source"><a href="#" title="" target="_blank">Bildnachweis<i class="fas fa-external-link-alt link-icon"></i></a></div></div>
+</div>
+
+<aside class="notes"><ul>
+<li>FOLIEN NICHT FERTIG: Teil zu Heloisa und Abaelard muss ergänzt werden (1. Abaelards Konversion: Umdeutung der Strafe in Gnade; 2. Heloisas Ablehnung der Ehe; 3. Heloisas Konversion: Annahme der geistlichen Ehe) – Möglich: weitere Abbildungen einbinden (die allerdings v.a. historische Distanz markieren)</li>
+<li>Überleitung zu Heloisa und Abaelard: die figurale Relektüre von geschichtlichen Ereignissen wird aus der Bibel auf weltliche Ereignisse übertragen – Interpretationsmuster für die eigene Biografie – Konversionsnarrativ: passionale Liebe wird erotische Liebe</li>
+<li>Heloisa und Abaelard<ul>
+<li>Einführung – Biografie, Relektüre und Konversion (Abaelard)</li>
+<li>Beziehungsgeschichte und Briefwechsel (Konversion Heloisas)</li>
+<li>Einsatz verschiedener Liebesdiskurse (passional →  erotisch-christlich)</li>
+<li>figurale Umdeutung der Ehe</li>
+<li>Rezeption: Gründungslegende; Wiederentdeckung in Empfindsamkeit und Romantik</li>
+</ul>
+</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="gruenewald-kl-kreuzigung" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="fullscreen"><div class="img-container"><figure class="img-wrapper">
+
+
+</figure></div></div>
+</div>
+
+<aside class="notes"><ul>
+<li>Ausgangspunkt: Wie wird Jesus am Kreuz hier dargestellt? Ist das ein Gottessohn? Was bedeutet die Inschrift „INRI”? Sowohl Grund der Verurteilung (Majestätsbeleidung) als auch Vorausdeutung auf christliche Wendung (Gottessohn und König der Juden, von diesen aber nicht anerkannt)</li>
+<li>→ In der Folge geht es um die Beglaubigung der Behauptung, dass der verurteilte Verbrecher der Gottessohn ist.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="gruenewald-kl-kreuzigung" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container curtain">
+
+<div class="left-bottom-div curtain-left"></div>
+<div class="right-bottom-div curtain-right"></div>
+
+<div class="curtain-body">
+
+## Christliche Figuraldeutung
+- Problem: Wie kann man beweisen, dass der gekreuzigte Jesus der Messias ist?
+- Strategie: figurale Deutung von Begebenheiten aus dem Alten Testament
+- Beispiel: Historische Ereignisse als Präfigurationen des Heilsgeschehens
+- Konkret: Gefangenschaft Israels in Ägypten und Befreiung (= Exodus, 2. Buch Mose)
+</div>
+
+<p class="curtain-right--title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p>
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="gruenewald-kl-kreuzigung" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container curtain">
+
+<div class="left-bottom-div curtain-left"></div>
+<div class="right-bottom-div curtain-right"></div>
+
+<div class="curtain-body">
+
+## Exodus und Kreuz: die siebte Plage
+| Exodus (Ex 12)                              | figura                                   | Neues Testament                                            |
+| ------------------------------------------- | ---------------------------------------- | ---------------------------------------------------------- |
+| Ägypten, Knechtschaft                       | irdisches, sündhaftes Dasein             | Knechtschaft der Sünde (Röm 6,6)                           |
+| Israel, „mein erstgeborener Sohn“ (Ex 4,22) | das erwählte Volk                        | Christus, „Erstgeborener der Schöpfung“ (Kol 1,15)         |
+| Lamm ohne Fehler, geschlachtet              | Opfer, das den Tod abwendet              | „das Lamm Gottes, das die Sünde der Welt trägt“ (Joh 1,29) |
+| Blut an den Türpfosten                      | Schutzzeichen                            | Blut Christi, Erlösung (1 Kor 5,7)                         |
+| Tötung der ägyptischen Erstgeborenen        | Strafe für begangenes Unrecht            | Opfer des Sohnes am Kreuz, Vergebung der Sünden            |
+| Historisch                                  | Rituelle Erinnerung und Heilsversprechen | Erfüllung und Heilsgewissheit                              |
+
+</div>
+
+<p class="curtain-right--title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p>
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Chronologie der Synoptiker: Jesus stirbt am Rüsttag des Pessach, zur Stunde des Lammopfers; bei Johannes ist er selbst das Pessachlamm.</li>
+<li>Zweistufigkeit betonen: (1) historisches Ereignis wird als Heilsgeschichte Israels erzählt; (2) diese Erzählung wird als Vorausdeutung auf Christus gelesen. </li>
+<li>Paulus 1 Kor 5,7f.: „Unser Osterlamm ist geschlachtet, nämlich Christus“ </li>
+<li>Anschluss an die Folie davor: INRI als römische Verwaltungsformel, die zum Hoheitstitel umgedeutet wird – derselbe Mechanismus wie Pessachlamm → Agnus Dei.</li>
+</ul>
+</aside></script></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="gruenewald-kl-kreuzigung" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="6">6. Sitzung: </span><span> Heloisa und Abaelard</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Gesetz und Liebe: Bücher Mose
+- was heißt: „Jemandem die Leviten lesen”?
+- Beispiel für die detaillierten Lebensvorschriften: Lev 11 (rein/unrein)
+- aber auch: „Du sollst deinen Nächsten lieben wie dich selbst” (Lev 19,18)
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: style="font-size: smaller; line-height: 1.5" class="has-light-background drop" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Levitikus 11, 1.29–38: Nahrungsvorschriften
+- ["] Und der Herr redete mit Mose und Aaron und sprach zu ihnen: \[…\] Diese sollen euch auch unrein sein unter den Tieren, die auf der Erde wimmeln: der Maulwurf, die Maus und alle Arten der Eidechse,  der Gecko, die Koach-Eidechse, die Letaa-Eidechse, der Molch und das Chamäleon.  Die sind euch unrein unter allem kleinen Getier. Wer ihr Aas anrührt, der wird unrein sein bis zum Abend. Und alles, worauf ihr Aas fällt, das wird unrein, jedes hölzerne Gefäß oder Kleider oder Fell oder Sack, jedes Gerät, mit dem man arbeitet. All das soll man ins Waser legen, es ist unrein bis zum Abend und dann wieder rein.  Ist es aber ein irdenes Gefäß, in das ein solches Aas hineinfällt, so wird alles unrein, was darin ist, und ihr sollt es zerbrechen. Alle Speise, die man ist, wird unrein, wenn jenes Waser darankommt; und alles Getränk, das man trinkt, wird in solchen Gefäßen unrein. Und alles, worauf ein solches Aas fällt, wird unrein, es sei Ofen oder Herd; man soll es zerbrechen, denn es ist unrein und soll euch unrein sein. Nur die Brunnen und Zisternen, in denen sich Waser sammelt, bleiben rein. Wer aber das Aas darin anrührt, ist unrein. Und wenn ein solches Aas auf Samen fällt, den man sät, so bleibt er doch rein. Wenn man aber Waser über den Samen gegosen hat und es fällt danach ein solches Aas darauf, so wird er euch unrein.
+
+<p class="source">Die Bibel nach Martin Luthers Übersetzung, revidiert 2017, © 2016 Deutsche Bibelgesellschaft, Stuttgart.</p>
+</div>
+</div></script></section></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Levitikus 19, 1.17–19
+- ["] Und der Herr redete mit Mose und Aaron und sprach zu ihnen: \[…\] Du sollst deinen Bruder nicht hassen in deinem Herzen, sondern du sollst deinen Nächsten zurechtweisen, damit du nicht seinetwegen Schuld auf dich lädst. Du sollst dich nicht rächen noch Zorn bewahren gegen die Kinder deines Volks. Du sollst deinen Nächsten lieben wie dich selbst; ich bin der HERR. Meine Satzungen sollt ihr halten: Lass nicht zweierlei Art unter deinem Vieh sich paaren und besäe dein Feld nicht mit zweierlei Samen und lege kein Kleid an, das aus zweierlei Faden gewebt ist.
+
+<p class="source">Die Bibel nach Martin Luthers Übersetzung, revidiert 2017, © 2016 Deutsche Bibelgesellschaft, Stuttgart.</p>
+
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="gruenewald-kl-kreuzigung" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="6">6. Sitzung: </span><span> Heloisa und Abaelard</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Gesetz und Liebe: Bücher Mose
+- Gott manifestiert sich im Gesetz
+- hohe Zahl an Vorschriften
+- in Gänze nahezu unerfüllbar
+- Unerfüllbarkeit als negative Transzendenzerfahrung?
+
+
+</div>
+</div>
+
+<aside class="notes"><p>Relektüre und Umdeutung 2: was heißt: „jemandem die Leviten lesen” – die mosaischen Gesetze in Numeri und Levitikus (schiere Zahl; Gesetz und Transzendenz; weit mehr als 10 Gebote; Unerfüllbarkeit der Gesetze als negative Transzendenzerfahrung) – Jesu Relektüre der mosaischen Gesetze: die Aufhebung der Gesetze in der (Nächsten-)Liebe – polemischer Gegensatz: Religion des Gesetzes (Pharisäer) vs. Religion der Liebe</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="gruenewald-kl-kreuzigung" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="6">6. Sitzung: </span><span> Heloisa und Abaelard</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Kontext: Die Bergpredigt
+- Mt 5–7: erste große Lehrrede Jesu
+- Ort: ein Berg in Galiläa – Anklang an Sinai und Mose als Gesetzesmittler
+- Adressaten: Jünger, dazu die Volksmenge (Mt 5,1f.; 7,28)
+- Situation: römische Besatzung, Tempelkult, pharisäische Schriftgelehrsamkeit
+- Bau: Seligpreisungen (5,3–12) – Antithesen (5,21–48) – Vaterunser (6,9–13) – Warnungen (7,13–27)
+- Positionierung: nicht gegen das Gesetz, sondern gegen seine laxe Auslegung (5,17–20)
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Parallele: Lk 6,20–49, dort „Feldpredigt“ und kürzer; Mt hat den Stoff komponiert und verschärft.</li>
+<li>Die Antithesen („Ihr habt gehört … ich aber sage euch“) sind das Kernstück für „Gesetz und Liebe“: kein Widerspruch zum Gesetz, sondern dessen Zuspitzung bis zur Feindesliebe (5,44) und zur Goldenen Regel (7,12).</li>
+<li>Berg vs. Sinai: Mose steigt auf den Berg, um das Gesetz zu empfangen; Jesus spricht auf dem Berg als der, der es auslegt. Das ist die figura-Struktur – Mose wird nicht aufgehoben, sondern überboten.</li>
+<li>Für die Folie davor/danach: Mt 5,17 als Scharnier zitieren, dann die Antithese zum Ehebruch (5,27f.) als Beispiel, wie das Gesetz verschärft wird.</li>
+</ul>
+</aside></script></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="auto-fragments has-light-background drop" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Gesetz und Liebe: Die Bergpredigt
+- ["] Ihr sollt nicht meinen, dass ich gekommen bin, das Gesetz oder die Propheten aufzulösen; ich bin nicht gekommen aufzulösen, sondern zu erfüllen. Denn wahrlich, ich sage euch: Bis Himmel und Erde vergehen, wird nicht vergehen der kleinste Buchstabe noch ein Tüpfelchen vom Gesetz, bis es alles geschieht. \[…\] Denn ich sage euch: Wenn eure Gerechtigkeit nicht besser ist als die der Schriftgelehrten und Pharisäer, so werdet ihr nicht in das Himmelreich kommen. (Mt 5, 17–20)
+- ["] Ihr habt gehört, dass gesagt ist (2 Mose 20:14): »Du sollst nicht ehebrechen.« Ich aber sage euch: Wer eine Frau ansieht, sie zu begehren, der hat schon mit ihr die Ehe gebrochen in seinem Herzen. (Mt 5, 27-28)
+- ["] Alles nun, was ihr wollt, dass euch die Leute tun sollen, das tut ihnen auch! Das ist das Gesetz und die Propheten. (Mt 7, 12, vgl. Mt 22, 35-39)
+<p class="source">Die Bibel nach Martin Luthers Übersetzung, revidiert 2017, Deutsche Bibelgesellschaft, Stuttgart.</p>
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Zitat 2 (Mt 5,27f.): Antithese zum Ehebruch als Muster der Bergpredigt. Zuerst die zitierte Auslegung („Ihr habt gehört …“), dann die Setzung Jesu („Ich aber sage euch …“). Das Gesetz wird nicht abgeschafft, sondern von der äußeren Tat auf die Gesinnung ausgedehnt – der Blick, der begehrt, ist schon die Tat.</li>
+<li>Konsequenz: Das ist Verschärfung, nicht Abschwächung. Das „Erfüllen“ (5,17) ist also nicht quantitativ gemeint (mehr Vorschriften), sondern intensiv: Das Gesetz wird in seiner eigentlichen Absicht ernst genommen, und das ist die Liebe (7,12; Mt 22,37–40).</li>
+<li>Daraus folgt die Paradoxie, die in der Forschung immer wieder betont wird: Jesus verschärft das Gesetz bis zur Unerfüllbarkeit – und genau darin liegt die Gnade (= Angewiesenheit auf die Liebe Gottes), weil niemand sich durch Gesetzeserfüllung rechtfertigen kann. Paulus führt diesen Gedanken in Röm 13,8–10 zu Ende</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Paulus: Gesetz und Liebe
+- ["] Seid niemandem etwas schuldig, außer dass ihr euch untereinander liebt; **denn wer den andern liebt, der hat das Gesetz erfüllt.** Denn was da gesagt ist (2 Mos 20,13-17): »Du sollst nicht ehebrechen; du sollst nicht töten; du sollst nicht stehlen; du sollst nicht begehren«, und was da sonst an Geboten ist, das wird in diesem Wort zusammengefasst (3 Mos 19,18): »Du sollst deinen Nächsten lieben wie dich selbst.« Die Liebe tut dem Nächsten nichts Böses. So ist nun die Liebe des Gesetzes Erfüllung. (Röm 13,8–10)
+
+<p class="source">Die Bibel nach Martin Luthers Übersetzung, revidiert 2017, Deutsche Bibelgesellschaft, Stuttgart.</p>
+</div>
+</div></script></section></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="auto-fragments has-light-background drop" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Paulus: Ehe als Symbol
+- ["] Ihr Männer, liebt eure Frauen, wie auch Christus die Gemeinde geliebt hat (…) Wer seine Frau liebt, der liebt sich selbst. Denn niemand hat je sein eigenes Fleisch gehasst; sondern er nährt und pflegt es wie auch Christus die Gemeinde. Denn wir sind Glieder seines Leibes. »Darum wird ein Mann Vater und Mutter verlassen und an seiner Frau hängen, und die zwei werden ein Fleisch sein.« [(1 Mose 2,23-25)] Dies Geheimnis ist groß; ich deute es aber auf Christus und die Gemeinde. (Eph 5, 25-32)
+- ["] „Da sprach der Mensch: Das ist doch Bein von meinem Bein und Fleisch von meinem Fleisch; man wird sie Männin *(hebr. Ischa)* nennen, weil sie vom Manne *(hebr. Isch)* genommen ist. Darum wird ein Mann seinen Vater und seine Mutter verlassen und seiner Frau anhangen, und sie werden sein ein Fleisch. Und sie waren beide nackt, der Mensch und seine Frau, und schämten sich nicht.” (1 Mose 2,23-25)
+<p class="source">Die Bibel nach Martin Luthers Übersetzung, revidiert 2017, Deutsche Bibelgesellschaft, Stuttgart.</p>
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="leighton-abelard-heloise" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-top-div" style="width: 55%; clip-path: none;"></div><div class="left-bottom-div" style="width: 65%"><div class="slide-subtitle-left" onclick="Reveal.getPlugins().notes.open();">
+  <span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span>
+</div>
+
+<div class="left-bottom-div" style="width: 90%; background-color: var(--vl-brand)">
+<div class="title-panel">
+<p class="slide-title-left"><span class="slide-title-left--title">Lieben, Leben, Lesen<br></span><span class="slide-title-left--subtitle">Einführung in die vergleichende Literaturgeschichte</span></p>
+<p class="slide-title-left slide-title-left--author">Dr. habil. Joachim Harst<br>Allgemeine und Vergleichende Literaturwissenschaft<br>Universität des Saarlandes</p>
+</div></div></div>
+
+<!--Bildnachweis wird durch slide-img-js befüllt -->
+<div class="right-image-source"><a href="#" title="" target="_blank">Bildnachweis<i class="fas fa-external-link-alt link-icon"></i></a></div></div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="leighton-abelard-heloise" data-src-size="45%" data-src-position="80% 90%" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="fullscreen"><div class="img-container"><figure class="img-wrapper">
+
+
+<div class="block">
+
+Edmund Blair Leighton, <em>Abelard and his Pupil Heloise</em>, 1882. Öl auf Leinwand, Privatbesitz.
+
+Präraffaelitischer Blick auf das Paar: Heloisa im Goldbrokat, Abaelard als dunkler Gelehrter, beide über einem kleinen Buch. Die Klosterarkaden verlegen die Pariser Affäre vorweg ins Kloster.
+
+Quelle: <a href="https://commons.wikimedia.org/wiki/File:Edmund_Blair_Leighton_-_Abelard_and_his_Pupil_Heloise.jpg" target="_blank">Wikimedia Commons</a>
+</div>
+
+ <!-- .element: style="position: absolute; left: 5%; bottom: 0%; max-width: 30%; background: rgba(255,255,255,0.85); padding: 0.8em 1em; font-size: 0.55em; line-height: 1.35" class="fragment" -->
+
+
+</figure></div></div>
+</div>
+
+<aside class="notes"><ul>
+<li>Kontrast zum Text: Bei Abaelard ist vom offenen Buch die Rede, über dem mehr über Liebe als über Lektüre gesprochen wird. Das Bild zeigt das Buch, aber die Blicke gelten einander.</li>
+<li>Die Szene ist still und beinahe züchtig; von der Sinnlichkeit, die Heloisa in Brief 4 beschreibt, bleibt nichts.</li>
+<li>Die Klosterarkaden projizieren den späteren Konvent rückwärts in die Liebesgeschichte – ein Hinweis darauf, dass das Bild die Geschichte vom Ende her erzählt.</li>
+<li>Anschluss: die meisten Bil Bilder zum Stoff stammen aus dem 18./19. Jh. und zeigen nicht das Mittelalter, sondern dessen Vorstellung davon.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="tpl-heloisa" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="6">6. Sitzung: </span><span> Heloisa und Abaelard</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Genre und Quellenlage
+- Genre: Literarischer Briefwechsel, um 1133
+	- Brief 1: Abaelards Autobiografie, an einen Freund gerichtet
+	- Briefe 2–12: Briefwechsel zwischen Heloisa und Abaelard
+- Geschichte einer illegitimen Liebe und ihres Wandels
+- Dokument einer weiblichen Stimme
+- Konversionsnarrativ: passional (sinnliche Leidenschaft) → geistlich (Ehe mit Christus)
+- Frage der Authentizität: nachträglich komponiertes Dokument?
+</div>
+</div></script></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Geschichte des Briefwechsels
+- Abaelard (1079–1142), erfolgreicher Theologe und Lehrer in Paris, unterrichtet die junge Heloisa, eine erotische Affäre beginnt [(Zitat 1)](#zitat-1)
+- Heloisas Vormund fordert Eheschließung, Abaelard besteht auf Geheimhaltung, Heloisa ist dagegen [(Zitat 2)](#zitat-2)
+- nach Bekanntwerden der Ehe veranlasst Abaelard Heloisa, ins Kloster einzutreten, um die Ehe zu verbergen
+- Abaelard trifft Heloisa weiterhin heimlich im Kloster [(Zitat 3)](#zitat-3)
+- Heloisas Vormund rächt die Familienehre: Abaelard wird kastriert (Strafe)
+- auch Abaelard geht ins Kloster und erfährt Bekehrung (Strafe → Gnade)
+- Heloisa wird Äbtissin des „Paraklet” und erfährt geistliche Unterstützung von Abaelard
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" id="zitat-1" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Lehren und Lieben
+- ["] unter dem Deckmantel der Unterweisung gaben wir uns ganz der Liebe hin, und unsere Beschäftigung mit Lektüre bot uns die Stille Abgeschiedenheit, die unsere Liebe sich wünschte. Da wurden über dem offenen Buch mehr Worte über Liebe als über Lektüre gewechselt; da gab es mehr Küsse als Sprüche (Abaelard, Brief 1.14, S. 16)
+
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: style="font-size: smaller; line-height: 1.5" class="has-light-background drop" id="zitat-2" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Heloisas Ablehnung der Ehe
+- ["] Meine Liebe schlug um in solchen Wahnsinn, daß sie sich selbst das, was sie einzig begehrte, raubte ohne Hoffnung auf Wiedererlangung, indem ich selbst auf deinen Befehl zugleich mit dem Gewand auch meine Seele umwandelte, um zu zeigen, daß du allein Herr meines Leibes und meiner Seele seist. Nichts habe ich je bei dir gesucht (…) als dich selbst: dich schlechthin begehrte ich, nicht das, was dein war. Kein Ehebündnis, keine Morgengabe habe ich erwartet; nicht meine Lust und meinen Willen suchte ich zu befriedigen, sondern den deinigen. Mag dir der Name ‚Gattin’ heiliger und ehrbarer scheinen, mir war allezeit reizender die Bezeichnung ‚Geliebte’, oder gar – verarg es mir nicht – deine ‚Konkubine’, deine ‚Dirne’. (…) Du hast es nicht verschmäht, einige der Gründe anzuführen, mit denen ich versuchte, dich von unserer Ehe und der unseligen Vermählung abzuhalten, allein du hast diejenigen fast alle unerwähnt gelassen, an denen ich die Liebe der Ehe, die Freiheit dem Zwang vorzog. Gott rufe ich an als Zeugen; wollte mich heute der Kaiser, der Herr der Welt, der Ehre seines Ehebetts würdigen und mir zusichern, für immer über die ganze Welt gebieten zu können; für süßer und würdiger achtete ich’s, deine Buhlerin zu heißen als seine Kaiserin (Heloisa, Brief 2.7, S. 64f.).
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" id="zitat-3" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Heloisas Sehnsucht im Konvent
+- ["] Aber jene Wonnen der Liebenden, die wir miteinander genossen, waren mir so süß, daß sie mir weder missfallen noch eben aus dem Gedächtnis schwinden können. Wohin ich mich wende, immer stehen sie mir vor Augen und wecken sehnsüchtiges Verlangen. (…) Mitten im feierlichen Hochamt, wo das Gebet reiner sein soll als sonst, haben mein armes Herz so ganz jene wollüstigen Phantasiegebilde eingenommen, daß ich nur für ihre Lüsternheiten offen bin, nicht für das Gebet. Die ich aufstöhnen müßte über das Begangene, seufze lieber nach dem Vergangenen (Heloisa, Brief 4.9, S. 86)
+
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" id="zitat-4" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Weltliche und geistliche Ehe
+- ["] Glücklicher Tausch des Ehebundes, der dich, einstmals die Gattin eines armen elenden Menschen, nun in das Brautgemach des Königs aller Könige erhebt und dich durch dieses Ehrenvorrecht nicht allein über deinen bisherigen Gatten, sondern über alle Knechte dieses Königs erhebt. (Brief 5,4)
+- ["] Über die Auszeichnung mit diesem Vorrecht frohlockt die Braut im *Hohenlied* \[…\] : „Ich bin schwarz, aber lieblich, darum hat der König mich geliebt und in seine Kammer geführt.” \[…\] Mit diesen Worten wird zwar im allgemeinen die betrachtende Seele beschrieben, die im besonderen die Braut Christi genannt wird; aber noch deutlicher bezeugt es das Gewand, das ihr tragt, daß sich dies auf euch bezieht. (Brief 5,5)
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" id="zitat-5" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Heloisa und Abaelard</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+- ["] Welch reichliche Zinsen trägt das Pfund deiner Weisheit Tag für Tag dem Herrn! \[…\] Welch unheilvoller Verlust, welch beklagenswerter Schaden, wenn du dich den schmutzigen Lüsten des Fleisches hingegeben und mit Schmerzen wenige Kinder zur Welt gebracht hättest, die du jetzt mit Freuden eine zahlreiche Schar für das Himmelreich gebierest. Ein Weib wärest du geblieben wie alle andern, die du jetzt hoch selbst über den Männern stehst, die du Evas Fluch in den Segen der Maria gewandelt hast! (Brief 5,19)
+</div>
+</div></script></section></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" template="" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+## Konversionsmomente
+- Brief 1: Lebens- und Leidensgeschichte als Trost für Andere, mit Schriftzitaten belegt (die Kastration als verdiente Strafe, der Gang ins Kloster als erzwungene Lebenswende)
+- Brief 4 und 5: gegenseitiger Beistand und Relektüre der Beziehungsgeschichte (aus Strafe wird Gnade, [aus Eva wird Maria](#zitat-5), [Hohelied-Zitat](#zitat-4))
+</div>
+
+<aside class="notes"><ul>
+<li>Brief 1: Scham, nicht Frömmigkeit hat mich ins Kloster getrieben (1,25); Kastration macht nach dem Wortlaut des Gesetzes unrein (1,25), erweist sich aber als hilfreich für zwischengeschlechtliche Frömmigkeit (die als urchristlich und positiv dargestellt wird: 1,50–55); Arbeit mit Erfüllungsstrukturen: „und an mir sollte sich das Wort erfüllen: ‚Meine Feinde sind meine Richter’” (1,31)</li>
+<li>Brief 4: Heloisa beschuldigt sich, dass sie Abaelard (wie Eva) durch die Ehe zu Fall gebracht habe; immerhin sei die Kastration eine Art Gnade, weil sie Abaelard die Lust nimmt, während Heloisa selbst ihn immer noch begehrt; sie ist zur Reue nicht fähig und erlebt sich als unfromm (4,9f.)</li>
+<li>Brief 5: Abaelard korrigiert Heloisa: die Ehe sei ein Glück, weil sie dazu geführt habe, dass beide ins Kloster gegangen sind; im Kloster habe Heloisa als Braut Christi den Schritt von der sündigen Eva zu Maria gemacht (Braut des Herrn, die ihm immer neue Töchter gebiert); Abgrenzung gegen Origines (Wort/Geist)</li>
+</ul>
+</aside></script></section><section ><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="tpl-heloisa" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="6">6. Sitzung: </span><span> Heloisa und Abaelard</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Rezeption
+- Briefwechsel als Gründungsdokument
+- Beisetzung im Doppelgrab (1142/1164)
+- Übersetzung auf Friedhof Père Lachaise (1817)
+- zentrale Bedeutung für Liebesdiskurs seit Empfindsamkeit <br> (vgl. J.J. Rousseau, *La Nouvelle Héloise*, 1761)
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" template="" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/40/AbelardHeloiseTomb.jpg" alt="Grabmal" style="position: absolute; left: 0%; top: 0%; height: 100%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center; object-fit: fill">
+
+Grabmal von Abaelard und Heloisa auf dem Friedhof Père Lachaise, Paris (1817), Quelle: wikipedia<!-- .element: style="transform: rotate(-90deg) translate(40%, 460%); font-size: smaller; background: lightgrey; position: absolute; left: 20%; top: 85%; height: 15%; width: 60%; display: flex; flex-direction: column; align-items: start; justify-content: center" -->
+</div></script></section></section></div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/obsidian-markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+
+    <script src="plugin/zoom/zoom.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script src="plugin/mermaid/mermaid.js"></script>
+    <script src="plugin/chart/chart.umd.js"></script>
+    <script src="plugin/chart/plugin.js"></script>
+    <script src="plugin/menu/menu.js"></script>
+    <script src="plugin/customcontrols/plugin.js"></script>
+
+    <script src="Resources/js/markers.js"></script>
+    <script src="Resources/js/slide-img-db.js"></script>
+    <script src="Resources/js/titles.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.KaTeX,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+            ],
+            allottedTime: "120",
+
+            katex: {
+                local: 'plugin/math/katex',
+                extensions: ["mhchem"],
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":false,"center":false,"transition":"slide","transitionSpeed":"default","width":1920,"height":1080,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+</body>
+</html>
