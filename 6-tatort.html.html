@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Martínez – Crímenes imperceptibles (2)</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="dist/theme/white.css" id="theme" />
+    <link rel="stylesheet" href="plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="plugin/customcontrols/style.css">
+
+
+    <link rel="stylesheet" href="Resources/css/slides-tokens.css" />
+    <link rel="stylesheet" href="Resources/css/vl-slides.css" />
+
+    <script defer src="dist/fontawesome/all.min.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="martinez-cover" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-top-div" style="width: 55%; clip-path: none;"></div><div class="left-bottom-div" style="width: 65%"><div class="slide-subtitle-left" onclick="Reveal.getPlugins().notes.open();">
+  <span class="session-span" data-session="6">6. Sitzung: </span><span>Martínez – Crímenes imperceptibles (2)</span>
+</div>
+
+<div class="left-bottom-div" style="width: 90%; background-color: var(--vl-brand)">
+<div class="title-panel">
+<p class="slide-title-left"><span class="slide-title-left--title">Tatort Campus<br></span><span class="slide-title-left--subtitle">Detektivisches Wissen<br>zwischen Nord und Süd</span></p>
+<p class="slide-title-left slide-title-left--author">Dr. habil. Joachim Harst<br>Allgemeine und Vergleichende Literaturwissenschaft<br>Universität des Saarlandes</p>
+</div></div></div>
+
+<!--Bildnachweis wird durch slide-img-js befüllt -->
+<div class="right-image-source"><a href="#" title="" target="_blank">Bildnachweis<i class="fas fa-external-link-alt link-icon"></i></a></div></div>
+</div>
+
+<aside class="notes"><ul>
+<li>Beginn mit Claras Impuls: Die Schlusswendung des Romans – Erläuterungen</li>
+<li>Bezug der Detektivfigur(en) auf die Frage nach Objektivität<ul>
+<li>Seldom als Mittäter: das ursprüngliche Verbrechen in der Serie untergehen lassen – natürliche Tode als Morde gefälscht – souveräner Beobachter, der die Vorgehensweise der Polizei antizipieren kann</li>
+<li>Fortsetzung der Reihe durch einen Dritten: Tarnung des eigenen Verbrechens als Teil einer Serie – Seldom wird vom souveränen Beobachter zum Involvierten, der rätselt</li>
+</ul>
+</li>
+<li>„Ästhetik des Denkens” und „Abduktion”: Der telepathische Mord und sein Zusammenhang mit der Geschichte</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="martinez-cover" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="6">6. Sitzung: </span><span> Martínez – Crímenes imperceptibles (2)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Standpunkte der Detektivfiguren
+- drei Positionen Seldoms
+	- scheinbar: Adressat der Botschaften, Logiker und Autor, Privatdetektiv
+	- tatsächlich: Mittäter, „fälscht” Serienmorde, um ursprüngliches Verbrechen zu verbergen
+	- legt gleichzeitig Spuren für Erzähler, um die wahre Geschichte mitzuteilen
+- Position Erzähler: randständiger Beobachter, Adressat Seldoms
+- [>] Beobachter sind in Geschehen involviert
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ortelius-typus" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="right-image-source"><a href="#" title="" target="_blank">Quelle<i class="fas fa-external-link-alt link-icon"></i></a></div>
+</div>
+
+<aside class="notes"><ul>
+<li>Ortelius: Typus Orbis Terrarum (1572) – erstes modernes Kartenwerk – Beispiel bei @Mignolo-2011</li>
+<li>Blick von oben, Fokus auf Atlantik, Planet wird verfügbar gemacht</li>
+<li>entspricht Gestus von Tordesillas: abstrakte planetare Linie ordnet Herrschaftgebiete und Wissen</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ortelius-typus" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container curtain">
+
+<div class="left-bottom-div curtain-left"></div>
+<div class="right-bottom-div curtain-right"></div>
+
+<div class="curtain-body">
+
+## Epistemology of Zero Point
+- Bezugspunkt Carl Schmitt: „Globales lineares Denken”
+	- Linien, die Territorien und Wissen ordnen
+	- Ausgangspunkt Vertrag von Tordesillas 1494
+	- Linie erzeugt Beobachter (Nullpunkt) und Beobachtete
+- [>] „Zero point epistemology”
+
+<!-- begin::[@Mignolo-2011.md] -->
+- ["] The geopolitical and biographical politics of knowledge are hidden in the transparency and universality of the zero point. #Quote (3)
+<!-- .element: style="margin-top: 1em" -->
+<!-- end::[@Mignolo-2011.md] -->
+<!-- .element: style="margin-top: 1em" -->
+
+<div class="block">
+
+## Locus of enunciation
+- scheinbar universales vs. verortetes Wissen
+- „cogito ergo sum” vs. „I am where I think (and you too)”
+- Klassifikator vs. Klassifizierte (vgl. auch Bourdieu)
+- Bsp. Franciso de Vitorias Argumentation (Gleichheit vor dem Völkerrecht, Ungleichheit vor der Entwicklungslinie)
+</div>
+
+<!-- .element: class="fragment" data-fragment-index="1" -->
+
+<p class="source">Mignolo, W. (2011). I Am Where I Think: Remapping the Order of Knowing. In F. Lionnet & S. Shih (Eds.), The creolization of theory (pp. 159–192). Duke UP.</p>
+</div>
+
+<p class="curtain-right--title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Martínez – Crímenes imperceptibles (2)</span></p>
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ortelius-typus" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container curtain">
+
+<div class="left-bottom-div curtain-left"></div>
+<div class="right-bottom-div curtain-right"></div>
+
+<div class="curtain-body">
+
+## Bezug zu Martínez
+- zero point: abstrakte Mathematik (Seldoms theoretische Beschäftigung mit Serien und ihrer Logik)
+- locus of enunciation: Serie der Ereignisse (Seldoms unschuldige Fortschreibung der Serie verselbständigt sich)
+</div>
+
+<p class="curtain-right--title"><span class="session-span" data-session="6">6. Sitzung: </span><span>Martínez – Crímenes imperceptibles (2)</span></p>
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="martinez-cover" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="6">6. Sitzung: </span><span> Martínez – Crímenes imperceptibles (2)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Weitere Aspekte
+- „Ästhetik des Denkens”: Kap. 22, vgl. auch Kap. 14
+- Mathematik und Magie: die Pythagoäer
+- literarische Machart:
+	- serieller Charakter der Kapitel
+	- anekdotische/episodische Einschübe
+
+</div>
+</div>
+
+<aside class="notes"><h2 id="mathematik-und-magie">Mathematik und Magie</h2>
+<ul>
+<li>Die Symbolreihe wird als pythagoreische „Zahlenschrift&quot; gelesen: Kreis (1), Fisch (2), Dreieck (3), Tetraktys (10 = 1+2+3+4). Pythagoräer: Kennen der Symbole bedeutet auch Macht über die Dinge</li>
+<li>Musik: Die Konsonanzen (Oktave 2:1, Quinte 3:2, Quarte 4:3) sind rationale Verhältnisse. → Überzeugung, die Welt sei rational geordnet – ein sinnliches Erlebnis wird zum Beweis einer metaphysischen Ordnung.</li>
+<li>Übertragung auf Kosmos</li>
+<li>Pythagoras als Wunderheiler: Seele, Zahl und Kosmos stehen in einem Analogieverhältnis, das sich praktisch nutzen lässt. </li>
+<li>Öffentliche Lehre vs. Geheimwissen – Mathematik, Macht und Arkandisziplin</li>
+<li>Legende: Anti-Pythagoreischer Aufstand in Kroton – Haus des Milon, in dem die Pythagoräer tagten, wurde angezündet, nur wenige entkamen – Zusammenhang mit der Tagung der Mathematiker (Fermats Satz) und der Furcht vor einem Anschlag</li>
+</ul>
+</aside></script></section></div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/obsidian-markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+
+    <script src="plugin/zoom/zoom.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script src="plugin/mermaid/mermaid.js"></script>
+    <script src="plugin/chart/chart.umd.js"></script>
+    <script src="plugin/chart/plugin.js"></script>
+    <script src="plugin/menu/menu.js"></script>
+    <script src="plugin/customcontrols/plugin.js"></script>
+
+    <script src="Resources/js/markers.js"></script>
+    <script src="Resources/js/slide-img-db.js"></script>
+    <script src="Resources/js/titles.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.KaTeX,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+            ],
+            allottedTime: "120",
+
+            katex: {
+                local: 'plugin/math/katex',
+                extensions: ["mhchem"],
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":false,"center":false,"transition":"slide","transitionSpeed":"default","width":1920,"height":1080,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+</body>
+</html>
