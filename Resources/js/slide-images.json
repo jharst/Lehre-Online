@@ -1887,5 +1887,22 @@
       "Héloïse d'Argenteuil"
     ],
     "keywords": []
+  },
+  "ex-machina-testszene": {
+    "url": "https://www.cinemadebuteco.com.br/wp-content/uploads/2015/08/Ex-Machina-2.jpg",
+    "src-label": "Filmstill",
+    "src-href": "https://en.wikipedia.org/wiki/Ex_Machina_(film)",
+    "keywords": [
+      "Film",
+      "KI"
+    ]
+  },
+  "ex-machina-poster": {
+    "url": "https://m.media-amazon.com/images/M/MV5BMDBkOWJiMDEtOTMxOC00NzU2LWE3YjItODUzMWNjYmEyZWQzXkEyXkFqcGc@._V1_.jpg",
+    "year": 2015,
+    "src-label": "Filmposter",
+    "src-href": "https://en.wikipedia.org/wiki/Ex_Machina_(film)",
+    "src-size": "90%",
+    "src-position": "right"
   }
 }

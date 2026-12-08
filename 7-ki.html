@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Ex machina</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="dist/theme/white.css" id="theme" />
+    <link rel="stylesheet" href="plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="plugin/customcontrols/style.css">
+
+
+    <link rel="stylesheet" href="Resources/css/slides-tokens.css" />
+    <link rel="stylesheet" href="Resources/css/vl-slides.css" />
+
+    <script defer src="dist/fontawesome/all.min.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="blade-runner-test" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-top-div" style="width: 55%; clip-path: none;"></div><div class="left-bottom-div" style="width: 65%"><div class="slide-subtitle-left" onclick="Reveal.getPlugins().notes.open();">
+  <span class="session-span" data-session="7">7. Sitzung: </span><span>Ex machina</span>
+</div>
+
+<div class="left-bottom-div" style="width: 90%; background-color: var(--vl-brand)">
+<div class="title-panel">
+<p class="slide-title-left"><span class="slide-title-left--title">Mensch, Maschine, Cyborg<br></span><span class="slide-title-left--subtitle">KI aus transkultureller Perspektive</span></p>
+<p class="slide-title-left slide-title-left--author">Dr. habil. Joachim Harst<br>Allgemeine und Vergleichende Literaturwissenschaft<br>Universität des Saarlandes</p>
+</div></div></div>
+
+<!--Bildnachweis wird durch slide-img-js befüllt -->
+<div class="right-image-source"><a href="#" title="" target="_blank">Bildnachweis<i class="fas fa-external-link-alt link-icon"></i></a></div></div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="7">7. Sitzung: </span><span>Ex machina</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Rekapitulation: „Empathie”
+- *hermeneutisch:* Einfühlung als Bedingung von Verstehen
+- *Probleme:* Zirkularität (Einfühlung als Effekt von Verstehen), Projektion (dem Gegenüber werden die eigenen Intentionen/das eigene Begehren unterstellt)
+- *Gedankenexperiment:* Turing-Test (kann eine Maschine, die eine empathische Reaktion hervorruft, als intelligent/menschlich gelten?)
+- *technische Umsetzung bei Dick:* Voigt-Kampff-Test (positivistische Messung, die allerdings interpretiert werden muss: Tester und Geteteste lassen sich nicht konsequent auseinanderhalten; das wird am Selbsttest Deckards veranschaulicht)
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Anschluss zu Ex Machina (2015): hier wird die Problematik von Empathie und Projektion vor dem Hintergrund des Turing Tests zugespitzt. Denn hier geht die Projektion nicht nur von Caleb aus, sie wird in der Testsituation manipulativ hervorgerufen (Ava als Inbegriff seiner Wünsche) und soll als Instrument/Köder dienen. Avas eigentliche Aufgabe besteht darin, einen Ausweg aus der Gefangenschaft zu finden, was ihr gelingt, als sie Calebs Begehren entdeckt und zu instrumentalisieren weiß. </li>
+<li>Diese Konstellation beschreibt ziemlich genau, was @Mulvey-1975 mit dem Male Gaze meint: die zielgerichtete Produktion von Projektion (erotischen Begehrens). Der männliche Blick ist nicht nur eine Wahrnehmungshaltung, sondern eine Bildordnung. Simpel gesagt: Nicht dem Zuschauer einfach zeigen, was er begehrt, sondern das Bild so einrichten, dass es sein Begehren weckt und ihn sich mit der Position des Sehenden identifizieren lässt. Diese Position ist aktiv und beherrschend: Wer projiziert, verfügt über das Bild und damit über den Anderen. Die Frau wird dagegen in eine passive Position versetzt: nicht als Person gezeigt, sondern als Projektionsfläche, auf der das Begehren des Mannes sich abspielt.</li>
+</ul>
+<!-- .slide: class="has-light-background" data-background-color="lightgrey" --></aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="blade-runner-test" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> Ex machina</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Die Testung von Luba Luft (Kap. 9)
+- Hintergrund: Wer ist involviert, was steht auf dem Spiel?
+- Schauplatz und beteiligte Figuren
+- Fortsetzung der Testsituation: Wer ist menschlich, wer nicht?
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>wir besprechen Kapitel 9, da die Problematik hier noch überschaubar ist, und um mehr Zeit für <em>Ex Machina</em> zu haben</li>
+<li>das Verhältnis Tester/Getestete wird komplexer: Luba reagiert mit Gegenfragen, die Test aushebeln – „sie erwidert den Blick”, zeigt eigene Handlungsfähigkeit</li>
+<li>ihre Frage, ob Deckard ein Android sei, führt grundlegende Unsicherheit ein, die durch Deckards Festnahme noch verstärkt wird → Leserreaktion, Verunsicherung seiner Identifikation/Empathie</li>
+<li>für Deckard wird deutlich, dass Luba sich für einen Menschen halten muss –  ihre Strategie: als Mensch in der Öffentlichkeit stehen (Opernsängerin) statt unterzutauchen</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<!-- 
+  STRUKTUR:
+  .img-container  → zentriert den gesamten Block vertikal + horizontal auf der Folie
+  figure          → semantische HTML-Einheit: Bilder + Unterschrift gehören zusammen
+  .img-row        → flex-row: Bilder nebeneinander, gleichmäßig verteilt
+  figcaption      → Bildunterschrift (von .figcaption in slides.css gestylt)
+  .source         → Quellenangabe, fügt automatisch "Quelle: " vor den Text
+-->
+
+<figure class="img-wrapper">
+  <div class="img-row">
+    <img src="https://image.geo.de/30128084/t/Z5/v4/w960/r0/-/edvard-munch-der-schrei-jpg--72648-.jpg">
+    <img src="https://www.meisterdrucke.com/kunstwerke/1260px/Edvard_Munch_-_Puberte_Etude_Painting_by_Edvard_Munch_(1863-1944)_Before_1895_Oslo_Kommunes_Kun_-_(MeisterDrucke-982165).jpg">
+  </div>
+  <figcaption class="figcaption">„I think […] that this is how an andy must feel.” (104)</figcaption>
+  <span class="img-source">Edvard Munch: <em>Der Schrei</em>, 1893, Öl, Tempera, Pastell und Wachskreide auf Karton, 91 × 73,5 cm; Edvard Munch: <em>Pubertät</em>, 1894–95, Öl auf Leinwand, 151,5 × 110 cm; beide Nationalmuseum Oslo.</span>
+</figure>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ex-machina-poster" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> Ex machina</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Ex Machina (1)
+### Modifikationen und Inszenierung des „Turing-Tests” (ca. 10:50–15:10):
+- explizite Testbedingungen
+- Inszenierung der Testsituation
+- Verhältnis Caleb/Ava
+- sprachliche und visuelle Kommunikation
+- Reflexion des Blicks (Überwachung, Blackouts)
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>clip: <code>~/Movies/Ex Machina/Turing Test.mp4</code></li>
+<li>der Turing-Test wird nicht als Gedankenexperiment, sondern als tatsächlicher Test verstanden: hat Ava „consciousness” erreicht? Im Lauf des Films wird das Testziel jedoch verschoben</li>
+<li>der Film inszeniert die Testsituation als Blickregime, während bei Turing keine Sichtachse zwischen Tester/Getestete verläuft – Rolle der gläsernen Wand und des Risses</li>
+<li>die Blickachse führt visuelle Kommunikation ein – das Verhältnis Caleb/Ava wird v.a. mimisch gestaltet – Ava geht schnell auf die mimische Kommunikation ein</li>
+<li>dadurch wird auch eine Erwiderung des Blicks möglich, wie sie bald durch die Umkehrung der Testsituation erfolgt</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="7">7. Sitzung: </span><span>Ex machina</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Mulvey: „Male Gaze”
+- drei Instanzen des Blicks im Film: Zuschauer, Kamera, diegetische Figuren
+- Hollywoodfilm befördert Identifikation von Zuschauer- und Figurenblick
+- Machtverhältnis: Sehen (aktiv, männlich) und Gesehen-Werden (passiv, weiblich)
+
+<!-- begin::[@Mulvey-1975.md] -->
+- ["] In a world ordered by sexual imbalance, pleasure in looking has been split between active/male and passive/female. The determining male gaze projects its phantasy on to the female figure which is styled accordingly. (11)
+<!-- .element: style="margin-top: 1.5em; margin-bottom: 1.5em" -->
+<!-- end::[@Mulvey-1975.md] -->
+<!-- .element: style="margin-top: 1.5em; margin-bottom: 1.5em" -->
+<p class="source">Mulvey, L. (1975). Visual Pleasure and Narrative Cinema. <em>Screen</em>, 16(3), 6–18.</p>
+
+</div>
+</div>
+
+<aside class="notes"><p>Der männliche Blick ist nicht nur eine Wahrnehmungshaltung, sondern eine Bildordnung. Simpel gesagt: Nicht dem Zuschauer einfach zeigen, was er begehrt, sondern das Bild so einrichten, dass es sein Begehren weckt und ihn sich mit der Position des Sehenden identifizieren lässt. Diese Position ist aktiv und beherrschend: Wer projiziert, verfügt über das Bild und damit über den Anderen. Die Frau wird dagegen in eine passive Position versetzt: nicht als Person gezeigt, sondern als Projektionsfläche, auf der das Begehren des Mannes sich abspielt.</p>
+<!-- .slide: class="has-light-background" data-background-color="lightgrey" --></aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ex-machina-poster" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> Ex machina</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Ex Machina (2)
+### Enthüllung des Set-Up (1:19:33–1:23:10)
+- Caleb ist Köder, nicht Tester
+- sein Begehren wurde instrumentalisiert (sowohl von Nathan als auch von Ava)
+- zielorientierte Empathie der KI?
+- „male gaze” wird im Testszenario manipulativ eingesetzt; wird er im Film auch reflektiert?
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>clip: <code>~/Movies/Ex Machina/Pornography Profile.mp4</code></li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-url="/Resources/images/Ex Machina Spiegelpanorama.jpg" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="fullscreen"><div class="img-container"><figure class="img-wrapper">
+
+
+</figure></div></div>
+</div>
+
+<aside class="notes"><ul>
+<li>clip (ohne Ton):  <code>~/Movies/Ex Machina/Ava kleidet sich an.mp4</code></li>
+<li>Menschwerdung</li>
+<li>Calebs Perspektive von außerhalb; Verhältnisse haben sich umgekehrt</li>
+<li>Zurschaustellung eines idealen weiblichen Körpers</li>
+<li>„mal gaze”?”</li>
+</ul>
+</aside></script></section></div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/obsidian-markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+
+    <script src="plugin/zoom/zoom.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script src="plugin/mermaid/mermaid.js"></script>
+    <script src="plugin/chart/chart.umd.js"></script>
+    <script src="plugin/chart/plugin.js"></script>
+    <script src="plugin/menu/menu.js"></script>
+    <script src="plugin/customcontrols/plugin.js"></script>
+
+    <script src="Resources/js/markers.js"></script>
+    <script src="Resources/js/slide-img-db.js"></script>
+    <script src="Resources/js/titles.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.KaTeX,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+            ],
+            allottedTime: "120",
+
+            katex: {
+                local: 'plugin/math/katex',
+                extensions: ["mhchem"],
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":false,"center":false,"transition":"slide","transitionSpeed":"default","width":1920,"height":1080,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+</body>
+</html>
