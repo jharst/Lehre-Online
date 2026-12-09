@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>De Santis – Die Fakultät (1)</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="dist/theme/white.css" id="theme" />
+    <link rel="stylesheet" href="plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="plugin/customcontrols/style.css">
+
+
+    <link rel="stylesheet" href="Resources/css/slides-tokens.css" />
+    <link rel="stylesheet" href="Resources/css/vl-slides.css" />
+
+    <script defer src="dist/fontawesome/all.min.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="de-santis-filosofia" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-top-div" style="width: 55%; clip-path: none;"></div><div class="left-bottom-div" style="width: 65%"><div class="slide-subtitle-left" onclick="Reveal.getPlugins().notes.open();">
+  <span class="session-span" data-session="7">7. Sitzung: </span><span>De Santis – Die Fakultät (1)</span>
+</div>
+
+<div class="left-bottom-div" style="width: 90%; background-color: var(--vl-brand)">
+<div class="title-panel">
+<p class="slide-title-left"><span class="slide-title-left--title">Tatort Campus<br></span><span class="slide-title-left--subtitle">Detektivisches Wissen<br>zwischen Nord und Süd</span></p>
+<p class="slide-title-left slide-title-left--author">Dr. habil. Joachim Harst<br>Allgemeine und Vergleichende Literaturwissenschaft<br>Universität des Saarlandes</p>
+</div></div></div>
+
+<!--Bildnachweis wird durch slide-img-js befüllt -->
+<div class="right-image-source"><a href="#" title="" target="_blank">Bildnachweis<i class="fas fa-external-link-alt link-icon"></i></a></div></div>
+</div>
+
+<aside class="notes"><ul>
+<li>FOLIEN NOCH NICHT FERTIG, s. <a href="obsidian://copilot-chat?vault=Notes&id=epoch%3A1795776532482">Chat</a></li>
+<li>heute: de Santis, <em>Filosofía y letras</em> (1998) – Campus-Roman, philologischer Krimi, postmoderne Autorschaft – Wissen und Macht &gt; Bourdieu, Mignolo als theoretische Schwerpunkte</li>
+<li>vorab ein Block zum kulturellen Hintergrund, weil der Roman ohne ihn schwer lesbar ist</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="karte-argentinien" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> De Santis – Die Fakultät (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Argentinien und Europa
+- Unabhängigkeit 1816, Konsolidierung erst um 1880
+- Einwanderungsland, Agrarexport, Metropole in der Pampa
+- Europa als Maßstab (Bildung, Kunst, Wissenschaft, Architektur), Abnehmer (Rindfleisch, Getreide) und Publikum (Verlage, Oper, Universität)
+- [>] Peripherie, die sich am Zentrum misst
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Ausgangspunkt: Argentinien ist im 19. Jh. ein Land, das seinen Reichtum aus dem Export von Rindfleisch und Getreide nach Europa zieht und gleichzeitig seine kulturelle Legitimation aus Europa bezieht.</li>
+<li>Das erzeugt eine doppelte Abhängigkeit: ökonomisch (Handelspartner) und symbolisch (Maßstab für Bildung, Kunst, Wissenschaft).</li>
+<li>Buenos Aires wird um 1900 zu einer Metropole mit Oper, Universitäten, Verlagen – aber als „Metropole in der Pampa“, also als importierte Urbanität ohne eigenes gewachsenes Bürgertum.</li>
+<li>Stadtplanung nach europäischem Vorbild: Haussmanns Paris als Modell für Boulevards, Parks und Repräsentationsbauten; die Formen sind übernommen, nicht aus lokalen Bedürfnissen entstanden.</li>
+<li>Bevölkerungsexplosion durch Einwanderung und Exportkapital (1887 ca. 400.000, 1936 ca. 2,5 Mio. Einwohner); die städtische Kultur bleibt auf Europa als Publikum und Maßstab bezogen.</li>
+<li>Die Pampa bleibt das Gegenbild der Stadt – Sarmientos „Barbarei“ – und wird literarisch gerade deshalb ständig beschworen.</li>
+<li>Wichtig für den Roman: Das Zentrum ist nicht nur geographisch fern, sondern strukturell überlegen. Wer dort publiziert oder studiert hat, hat symbolisches Kapital.</li>
+<li>Anschluss an Mignolo: „locus of enunciation“ – Wissen ist immer verortet, auch wenn es sich universal gibt. Das europäische Wissen erscheint ortlos, das argentinische muss seinen Ort rechtfertigen.</li>
+<li>Formulierung für die Diskussion: Die Peripherie ist nicht das Gegenteil des Zentrums, sondern dessen Rückseite – sie produziert die Werte, an denen sie gemessen wird, mit.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-url="https://http2.mlstatic.com/D_NQ_NP_635077-MLA79680172532_102024-O.webp" data-src-label="Reihe „El Séptimo Círculo”" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> De Santis – Die Fakultät (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Der Krimi als Artikulation dieses Verhältnisses
+- importierte Gattung: Poe, Doyle, Christie
+- Aneignung statt Nachahmung: Übersetzen, Fälschen, Parodieren
+- Borges/Bioy Casares: *Seis problemas* (1942), Reihe *El Séptimo Círculo*
+- Metareflexion: Detektiv als Leser, der *fremde* Zeichen entziffert
+- [>] Krimi als Sonde für Wissen und Macht
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Die Detektivgeschichte kommt als fertiges Gattungsmodell aus England, Frankreich und den USA nach Argentinien – mit festen Regeln, Schauplätzen und einer Rationalitätsnorm.</li>
+<li>Die argentinische Antwort ist keine einfache Übernahme. Borges und Bioy Casares schreiben 1942 <em>Seis problemas para don Isidro Parodi</em>: ein Detektiv im Gefängnis, der Fälle nur durch Zeitungslektüre löst. Das ist eine Parodie der Gattung und zugleich ihre Aneignung.</li>
+<li>Mit der Reihe <em>El Séptimo Círculo</em> (ab 1945) betreiben Borges und Bioy zugleich Kanonbildung: Sie übersetzen, kommentieren und kuratieren das Genre für ein spanischsprachiges Publikum. Übersetzung wird hier zur kulturellen Praxis der Peripherie.</li>
+<li>Der Detektiv ist dabei immer ein Leser: Er entziffert Zeichen, deren Code er nicht selbst gesetzt hat. Genau darin liegt die Anschlussfähigkeit an die Frage nach dem Verhältnis Zentrum/Peripherie – der argentinische Detektiv liest einen fremden Code.</li>
+<li>Vgl. im Vault Piglia – Borges y Gombrowicz: Die argentinische Tradition entsteht durch „falsificación“, „traducción como plagio“, „mezcla“.</li>
+<li>Für de Santis: Der Krimi ist die Form, in der die Universität über sich selbst sprechen kann. Die Gattung liefert die Erkenntnislogik, die Institution liefert das Feld.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="karte-argentinien" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> De Santis – Die Fakultät (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+##  Nation als Projekt
+- 1810 Revolution, 1816 Unabhängigkeit
+- 1853 Verfassung, 1880 Buenos Aires Hauptstadt
+- Nation als Projekt der Eliten: Schule, Literatur, Armee
+- Suche nach einem „Nationalepos”
+- vgl. Anderson: *Imagined Communities* (1983)
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Die Unabhängigkeit 1816 ist ein Akt der Eliten in Tucumán, keine nationale Bewegung. Das Land zerfällt danach jahrzehntelang in Provinzfraktionen und Bürgerkriege.</li>
+<li>Erst die Verfassung von 1853 und die Föderalisierung von Buenos Aires 1880 schaffen einen handlungsfähigen Nationalstaat – also rund 65 Jahre nach der Unabhängigkeit.</li>
+<li>Nation-building läuft über drei Kanäle: das Schulsystem (Ley 1420, 1884, allgemeine Schulpflicht), die Armee (Eroberung des „leeren“ Südens) und die Literatur (Kanon, Zeitschriften, Verlage).</li>
+<li>Das ist der Punkt für Anderson: Die Nation ist eine „imagined community“, die durch Medien und Institutionen hergestellt wird – und die Literatur spielt dabei eine zentrale Rolle.</li>
+<li>Wichtig für die Diskussion: Es gibt also keine „natürliche“ argentinische Nation, auf die sich ein Nationalepos berufen könnte. Die Nation ist selbst ein Konstruktionsprojekt, das nach seiner Legitimation sucht.</li>
+<li>Deshalb die Frage nach dem Epos: Ein Nationalepos wäre der Versuch, dieser Konstruktion einen Ursprung zu geben.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="karte-argentinien" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> De Santis – Die Fakultät (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Zivilisation und Barbarei
+- Sarmiento, *Facundo* (1845): Stadt gegen Land
+- Europa, Schrift, Bildung gegen Pampa, Gaucho, Mündlichkeit
+- Programm: Einwanderung, Schule, „Zivilisierung“ - Kehrseite: Gewalt der Befriedung (*Campaña del Desierto*, 1879)
+- [>] Das Dilemma bleibt ungelöst und wird literarisch wiederholt
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Sarmientos <em>Facundo</em> (1845) ist der Gründungstext der argentinischen Selbstbeschreibung: Zivilisation oder Barbarei, Stadt oder Land, Europa oder Pampa.</li>
+<li>Die Gegenüberstellung ist nicht neutral, sondern eine Wertung: Die Pampa steht für Rückständigkeit, Gewalt, Mündlichkeit; Europa für Fortschritt, Schrift, Bildung.</li>
+<li>Das Programm daraus: Einwanderung aus Europa, Schulpflicht, Ausbau der Städte – also die Erzeugung einer „europäischen“ Nation auf amerikanischem Boden.</li>
+<li>Die Kehrseite ist die militärische Befriedung der Grenze: Die <em>Campaña del Desierto</em> (1879) unter Roca ist ein Vernichtungskrieg gegen die indigene Bevölkerung, der als zivilisatorische Mission erzählt wird.</li>
+<li>Literarisch bleibt das Dilemma produktiv: Es wird immer wieder erzählt, umgestellt, parodiert – bei Hernández, bei Borges, bei Piglia.</li>
+<li>Für de Santis relevant: Die Universität ist der Ort, an dem „Zivilisation“ verwaltet wird. Der vierte Stock, das Archiv, die Papiere – das ist die Kehrseite der Zivilisation, das Ungeordnete, das sie ausschließt.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="cover-martin-fierro" data-src-size="contain" data-src-position="right" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> De Santis – Die Fakultät (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Nationalepos und Tradition
+- Kandidat: *Martín Fierro* (1872/79), José Hernández
+- Lugones, *El payador* (1916): Kanonisierung als Epos
+- Problem: Das Epos feiert den, den der Staat bekämpft
+- [>] Kein gesicherter Gründungstext, nur Varianten und Kommentare
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Argentinien hat keinen unumstrittenen Gründungstext. Der naheliegende Kandidat ist der <em>Martín Fierro</em> von José Hernández (1872, Fortsetzung 1879).</li>
+<li>Das Problem: Der Text feiert einen Gaucho, also genau die Figur, die der Staat als „barbarisch“ bekämpft. Das Epos ist also gegen das offizielle Nationsprojekt geschrieben.</li>
+<li><strong>Hernández und die Varianz des „Epos“:</strong> Der <em>Martín Fierro</em> ist kein Buch, das von Anfang an als Werk vorliegt. 1872 erscheint <em>El gaucho Martín Fierro</em> als billiges Volksheft (Folletín/Broschüre) für ein Publikum, das den Text mündlich, als Liedvortrag rezipiert – „cantar“ ist die Form, in der Fierro selbst spricht („Aquí me pongo a cantar / al compás de la vigüela“).</li>
+<li>Hernández selbst verändert den Text: Die achte Auflage der <em>Ida</em> (1874) erhält ein neues Vorwort („Carta a los editores“), 1879 erscheint <em>La vuelta de Martín Fierro</em> mit einem eigenen Vorwort („Cuatro palabras de conversación con los lectores“), in dem Hernández von elf Auflagen und 48.000 Exemplaren in sechs Jahren spricht.</li>
+<li>Dazu kommen Raubdrucke (ediciones piratas), Fortsetzungen, Bearbeitungen und die mündliche Tradition der Payadores (z. B. Sebastián C. Berón, Santiago Rolleri), die den Text weitersangen und veränderten. Erst ab etwa 1910 wird das Werk zum Buch – und zum Objekt eruditer Editionen.</li>
+<li>Hernández selbst rechnet mit dieser Varianz: Er veröffentlicht die kritischen Urteile über sein Werk in späteren Auflagen mit und macht den Text so zu einem offenen, kommentierten Gebilde. Das ist Edition und Kommentar in einem – ein früher Fall dessen, was de Santis’ Philologen später mit Brocca tun.</li>
+<li><strong>Lugones und die Kanonisierung:</strong> Im Mai 1913 hält Leopoldo Lugones sechs Vorträge im Teatro Odeón in Buenos Aires, vor einem Publikum, zu dem der Präsident Roque Sáenz Peña und mehrere Minister gehören. 1916 erscheinen die überarbeiteten Vorträge als <em>El payador</em> (zehn Kapitel, Tomo I „El hijo de la Pampa“; ein zweiter Band wird nie veröffentlicht).</li>
+<li>Lugones’ These: Der <em>Martín Fierro</em> sei eine Epopeya, für Argentinien das, was die <em>Ilias</em> für die Griechen sei. Er verknüpft den Gaucho mit dem antiken Helden und macht ihn zum „héroe y civilizador de la Pampa“ – eine Umkehrung Sarmientos: Der Barbar wird zum Zivilisator.</li>
+<li>Die Kanonisierung ist also ein doppelter Akt: ästhetisch (der Text wird als Epos gelesen) und politisch (er wird zum Kern der nationalen Identität erklärt, während Einwanderer in Massen ankommen – zwischen 1880 und 1916 über vier Millionen).<ul>
+<li>Wichtig: Lugones erfindet die Wertschätzung nicht. Unamuno, Menéndez y Pelayo, Subieta, Leguizamón hatten den Text schon positiv beurteilt; Ricardo Rojas greift die These fast gleichzeitig auf (Antrittsvorlesung zur argentinischen Literatur an der UBA, Juni 1913; <em>Historia de la literatura argentina</em>, 1917–1922). Aber Lugones’ Intervention ist die entscheidende: Er macht aus einem populären Text einen nationalen Kanon.</li>
+</ul>
+</li>
+<li>Das ist ein <strong>Akt der Konstruktion</strong>: Ein Text wird zum Gründungstext erklärt, weil man einen braucht. Die Tradition wird rückwirkend gestiftet – und sie wird von der Universität verwaltet (Rojas lehrt an der UBA, Lugones’ Vorträge sind ein öffentliches Ereignis der Hauptstadt).</li>
+<li>Genau das ist die Struktur, die de Santis im Roman wiederholt: Broccas Werk existiert nur in Varianten, und die Philologen streiten darüber, welche Fassung die authentische ist. Conde macht mit Brocca, was Lugones mit Hernández gemacht hat: Er stiftet einen Gründungstext, indem er die Biographie erfindet und den Zugang kontrolliert.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-visibility="hidden" template="" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+## Borges als Nationalautor
+- Borges: Nationalbibliothekar, Weltliterat, „autor nacional“ - *El escritor argentino y la tradición* (1951/53): Peripherie als Vorteil
+- Tradition als Aneignung, Fälschung, Übersetzung
+- Jüngere Generationen arbeiten sich an ihm ab: Piglia, Saer, Aira, de Santis
+- [>] Borges ist der Kanon, gegen den man schreibt
+</div>
+
+<aside class="notes"><ul>
+<li>Borges ist der argentinische Autor, an dem sich alles messen lassen muss: Direktor der Nationalbibliothek, international kanonisiert, vertritt „Universalliteratur”</li>
+<li>Vgl. auch Williamson – Borges in Context: Der junge Borges wollte Argentinien ein Nationalepos schenken, „capable of bringing a whole cultural world into existence“ (206f.) – ein Wunsch, den er mit <em>Ficciones</em> aufgibt.</li>
+<li>In <em>El escritor argentino y la tradición</em> (Vortrag 1951, gedruckt 1953) formuliert er die entscheidende These: Die argentinische Tradition ist nicht das Lokale, sondern der Zugriff auf die gesamte Weltliteratur. Die Peripherie ist ein Vorteil, weil sie ohne Ehrfurcht aneignen kann.</li>
+<li>Das ist eine Befreiung und eine Bürde zugleich: Wer nach Borges schreibt, schreibt immer gegen einen Kanon, der bereits alles für sich reklamiert hat.</li>
+<li>Vgl. im Vault Piglia – Borges y Gombrowicz: „Toda verdadera tradición es clandestina y se construye retrospectivamente y tiene la forma de un complot.“ Das ist die Gegenposition zu Lugones: Tradition nicht als Erbe, sondern als Komplott.</li>
+<li>Für de Santis: Brocca ist die Figur, die diesen Wunsch noch einmal versucht – und daran scheitert. Er will den Roman schreiben, „der sich mit der Wirklichkeit deckt“, also das Epos, das die Nation selbst wäre.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="de-santis-filosofia" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> De Santis – Die Fakultät (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Brücke zu de Santis
+- *Instituto de Literatura Nacional*: Kanon als Verwaltung
+- Homero Brocca: Autor ohne Original
+- homerische Frage + Tod des Autors
+- [>] Nationalliteratur als Verwaltungsproblem
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Jetzt lässt sich der Roman präzise lesen: Das <em>Instituto de Literatura Nacional</em> ist die Institution, die entscheidet, was nationale Literatur ist – und wer darüber sprechen darf.</li>
+<li>Homero Brocca ist der Nationalautor, der keiner ist: kein Original, nur Varianten, keine Biographie, nur Erfindungen. Der Name verweist auf die homerische Frage – das Epos ohne Autor.</li>
+<li>De Santis verbindet damit das postmoderne Diktum vom Tod des Autors: Die Abwesenheit des Autors ist nicht nur Theorie, sondern die Bedingung der Macht der Philologen. Wer den abwesenden Autor verwaltet, verwaltet die Nation.</li>
+<li>Conde betreibt genau das, was Lugones mit dem <em>Martín Fierro</em> gemacht hat: Er stiftet einen Gründungstext, indem er die Biographie erfindet und den Zugang kontrolliert.</li>
+<li>Der Schluss – die Universität versinkt, das Manuskript geht verloren, ersetzt durch den Bericht des Erzählers – ist die Konsequenz: Die Nation hat kein Original, nur Erzählungen über das Original.</li>
+<li>Überleitung zur Textarbeit: Wir lesen jetzt die ersten Kapitel und achten darauf, wie Raum (viertes Stockwerk, Archiv) und Wissen (Quellenzugang, Edition) zusammenhängen.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="de-santis-filosofia" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> De Santis – Die Fakultät (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Literaturkritik und Macht
+- Esteban: Sohn einer „bekannten Professorin“ – Einstellung durch Beziehung
+- Conde als Eminenz: Macht durch Absentierung von Autor und Manuskript
+- erfundene Biographie als Zugangsbeschränkung (99)
+- Timing statt Inhalt: Publikationen als Machtmittel
+- Estebans Edition: Intuition und Erfindung (64f.); seine Mitarbeit wird unterdrückt
+- Brocca-Tagung als Anschlag auf Condes Position (36–42); geschönter Tagungsbericht
+- Quellenzugang = Hierarchiegewinn (86), entwertet durch Novarios Fund (98)
+- [>] Der tote Autor als Kapital des Kritikers
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Ausgangspunkt: Das Feld der Brocca-Studien ist ein Bourdieusches Feld – es geht nicht um Wahrheit, sondern um Positionen und symbolisches Kapital.</li>
+<li>Esteban kommt nicht durch Leistung hinein, sondern durch die Beziehung seiner Mutter. Das zeigt sofort: Der Zugang zur Academia ist sozial, nicht meritokratisch.</li>
+<li>Conde verdankt seine Stellung einer Paradoxie: Er ist der größte Brocca-Experte, weil er den Zugang zu Brocca kontrolliert. Er hat die Biographie erfunden (99), er hält das Manuskript zurück, er entscheidet, wer forschen darf.</li>
+<li>Das Timing ist wichtiger als der Inhalt: Wann jemand publiziert, welche Quelle wann bekannt wird – das entscheidet über Karrieren. Estebans eigene Edition ist inhaltlich beliebig (Intuition und Erfindung, 64f.), aber sie wird ihm weggenommen.</li>
+<li>Die Tagung (36–42) ist der Versuch, Condes Position zu untergraben – und der Tagungsbericht schönt das Ergebnis. Auch die Dokumentation des Fachs ist also Machtpraxis.</li>
+<li>Der Quellenzugang als Aufstiegsmittel: Esteban findet die Spur zum Sanatorium Spinoza und steigt kurzfristig in der Hierarchie (86); sobald Novario dieselbe Quelle findet (98), ist der Vorteil weg. Wissen ist hier kein Besitz, sondern eine Position, die man verlieren kann.</li>
+<li>Pointe: Der postmoderne Satz „der Autor ist tot“ ist für Conde kein theoretisches Argument, sondern ein Geschäftsmodell. Die Abwesenheit des Autors ist die Bedingung seiner Macht.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="de-santis-filosofia" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> De Santis – Die Fakultät (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Wissen und Raum (Argentinische Universitätslandschaft)
+- UBA (1821): Hauptstadt, Hafen, nationale Machtzentrale
+- Landesinneres: Córdoba (1623), La Plata, Rosario, Tucumán
+- Gefälle: Zentrum vs. *interior*, nicht Nord vs. Süd
+- Reforma Universitaria 1918: Aufbruch von Córdoba gegen die Hauptstadt
+- [>] Wer Zugang zu Quellen hat, hat Macht – auch zwischen Universitäten
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Der Roman spielt an der Facultad de Filosofía y Letras der UBA (Calle 25 de Mayo, heute Puán 480); Esteban arbeitet im fiktiven <em>Instituto de Literatura Nacional</em>.</li>
+<li>Die Konkurrenz zwischen den Universitäten des Landesinneren und der UBA hat ein reales Fundament: Buenos Aires war seit 1821 als Instrument eines zentralistischen Staatsprojekts gegründet, Córdoba ist die ältere Universität (1623, nationalisiert 1856).</li>
+<li>Es handelt sich aber nicht um ein Nord-Süd-Gefälle, sondern um Zentrum (Hafen, Bundeshauptstadt) gegen <em>interior</em>. Die großen Traditionsuniversitäten des Inneren – Córdoba, La Plata, Rosario, Tucumán – haben eigenes Prestige, aber geringere Ressourcen und Sichtbarkeit.</li>
+<li>1918 geht die Reforma Universitaria von Córdoba aus: ein Aufstand der Provinz gegen die oligarchische Universität, der auf Buenos Aires und ganz Lateinamerika ausstrahlt. Das ist die historische Gegenbewegung im Gefälle.</li>
+<li>Für den Roman ist entscheidend: Wer zuerst eine Quelle findet, steigt in der Hierarchie. Das gilt innerhalb der Fakultät und zwischen den Universitäten – Wissen ist an Orte gebunden, und die Orte sind ungleich ausgestattet.</li>
+<li>Modell dahinter: Bourdieus <em>Homo academicus</em> analysiert genau diese Paris-vs.-Provinz-Hierarchie; die Provinz als Ort des „pouvoir insécure“. De Santis’ Satire ist das argentinische Echo.</li>
+<li>Vgl. Mignolo: „locus of enunciation“ – auch die Universität spricht von einem Ort aus, der ihre Reichweite begrenzt oder erweitert.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="de-santis-filosofia" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> De Santis – Die Fakultät (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Wissen und Raum (Der vierte Stock)
+- vierter Stock: verlassen, nur Papierlager
+- Expedition Marsillach: Akademiker verschwindet (42–49)
+- zweite Expedition: Leiche des Hausmeisters, Strick als Zeichen (51–58)
+- Archiv als Labyrinth: Gänge, Brücken, einsturzgefährdete Regale
+- Broccas topische Mnemotechnik (85)
+- [>] Das Wissen wohnt im Ungeordneten, das die Institution ausschließt
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Der vierte Stock ist der eigentliche Schauplatz des Romans: ein aufgegebener Raum, in dem sich Papier stapelt, Regale einstürzen, Gänge sich verengen.</li>
+<li>Die erste Expedition (Marsillach, 42–49) endet mit dem Verschwinden eines Akademikers – der Raum verschluckt seine Benutzer.</li>
+<li>Die zweite Expedition findet die Leiche des Hausmeisters mit einem Strick um den Hals (51–58): Der Mord ist als Zeichen inszeniert, das auf die Erzählung „Substitutionen“ verweist. Der Raum produziert Spuren, aber er ist auch ihr erster Leser.</li>
+<li>Das Archiv ist ein Labyrinth: Gänge, Brücken, schwankende Säulen, verschlossene Passagen. Es ist die Kehrseite der geordneten Universität – das Ungeordnete, das sie ausschließt und zugleich braucht.</li>
+<li>Anschluss an Foucault: Heterotopie – ein Ort, der außerhalb der normalen Ordnung steht und sie zugleich spiegelt. Der vierte Stock ist die Wahrheit der Fakultät, nicht ihr Gegenteil.</li>
+<li>Broccas topische Mnemotechnik (85): Er ordnet Erinnerung an Orte, an Räume. Wissen wird im Roman räumlich organisiert – und der Raum ist es, der die Macht verteilt.</li>
+<li>Mignolo-Anschluss: Die Geopolitik des Wissens ist hier wörtlich zu nehmen – wer den Raum kontrolliert (Conde hat den Schlüssel zu seinem Büro, Brocca lebt im vierten Stock), kontrolliert das Wissen.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="de-santis-filosofia" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="7">7. Sitzung: </span><span> De Santis – Die Fakultät (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Literatur und Macht
+- „Substitutionen“: Botschaft im Prozess der Übertragung entstellt
+- Erzählung als Verschlüsselung geheimer Nachrichten
+- Kehrseite: die Erzählung als „Einladung, zu sterben“ - Brocca als Schreiber: Memoiren eines Mitpatienten → dessen Selbstmord (86)
+- Ziel: „die Wirklichkeit schreiben“ (85)
+- [>] Ein Roman, der sich mit der Wirklichkeit deckt, tötet seine Leser
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Broccas Experiment im Sanatorium Spinoza (85): Er lässt die Erzählung „Substitutionen“ zirkulieren und beobachtet, wie sie sich im Prozess der Übertragung verändert – eine Art stille Post, die zugleich eine Verschlüsselung ist.</li>
+<li>Die Erzählung ist also doppelt: Sie ist Literatur und Botschaft, Fiktion und Kommunikationsmittel. Das erinnert an Borges’ „Garten der Pfade, die sich verzweigen“, wo eine Botschaft in einer Erzählung versteckt ist.</li>
+<li>Die Kehrseite: Wer die Botschaft liest, stirbt. Die Erzählung ist eine „Einladung, zu sterben“ – Literatur, die unmittelbar ins Leben eingreift.</li>
+<li>Broccas Dienst als Schreiber: Er schreibt die Memoiren eines Mitpatienten nieder, worauf dieser sich umbringt (86). Das Schreiben ist hier kein Dokumentieren, sondern ein Eingriff, der tötet.</li>
+<li>Broccas Ziel ist „die Wirklichkeit zu schreiben“ (85): ein Roman, der sich mit der Wirklichkeit deckt, keine Fiktion mehr ist, sondern Wirklichkeit produziert.</li>
+<li>Das ist die Hybris des Nationalepos in Ein-Mann-Form: Brocca will den Text schreiben, der die Nation selbst wäre – und der Roman endet damit, dass die Universität versinkt und das Manuskript verloren geht.</li>
+<li>Pointe: Die Literatur, die die Wirklichkeit deckt, ist tödlich. De Santis’ Roman ist damit auch eine Absage an den Traum vom Gründungstext.</li>
+</ul>
+</aside></script></section></div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/obsidian-markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+
+    <script src="plugin/zoom/zoom.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script src="plugin/mermaid/mermaid.js"></script>
+    <script src="plugin/chart/chart.umd.js"></script>
+    <script src="plugin/chart/plugin.js"></script>
+    <script src="plugin/menu/menu.js"></script>
+    <script src="plugin/customcontrols/plugin.js"></script>
+
+    <script src="Resources/js/markers.js"></script>
+    <script src="Resources/js/slide-img-db.js"></script>
+    <script src="Resources/js/titles.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.KaTeX,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+            ],
+            allottedTime: "120",
+
+            katex: {
+                local: 'plugin/math/katex',
+                extensions: ["mhchem"],
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":false,"center":false,"transition":"slide","transitionSpeed":"default","width":1920,"height":1080,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+</body>
+</html>

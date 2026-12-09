@@ -1904,5 +1904,12 @@
     "src-href": "https://en.wikipedia.org/wiki/Ex_Machina_(film)",
     "src-size": "90%",
     "src-position": "right"
+  },
+  "cover-martin-fierro": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/La_vuelta_de_Martín_Fierro_cover_-_1879.jpg/330px-La_vuelta_de_Martín_Fierro_cover_-_1879.jpg",
+    "year": 1879,
+    "src-label": "Historisches Cover",
+    "src-title": "Cover of 1879 first edition of La Vuelta de Martín Fierro",
+    "src-href": "https://en.wikipedia.org/wiki/Mart%C3%ADn_Fierro"
   }
 }
