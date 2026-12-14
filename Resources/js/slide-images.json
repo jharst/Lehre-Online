@@ -1911,5 +1911,15 @@
     "src-label": "Historisches Cover",
     "src-title": "Cover of 1879 first edition of La Vuelta de Martín Fierro",
     "src-href": "https://en.wikipedia.org/wiki/Mart%C3%ADn_Fierro"
+  },
+  "ishiguro-klara-cover": {
+    "url": "https://m.media-amazon.com/images/I/91fAfJucDfL._SL1500_.jpg",
+    "year": 2021,
+    "src-label": "Cover",
+    "src-href": "https://en.wikipedia.org/wiki/Klara_and_the_Sun",
+    "keywords": [
+      "Cover",
+      "KI"
+    ]
   }
 }
