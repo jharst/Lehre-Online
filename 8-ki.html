@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Ishiguro – Klara (1)</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="dist/theme/white.css" id="theme" />
+    <link rel="stylesheet" href="plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="plugin/customcontrols/style.css">
+
+
+    <link rel="stylesheet" href="Resources/css/slides-tokens.css" />
+    <link rel="stylesheet" href="Resources/css/vl-slides.css" />
+
+    <script defer src="dist/fontawesome/all.min.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ishiguro-klara-cover" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-top-div" style="width: 55%; clip-path: none;"></div><div class="left-bottom-div" style="width: 65%"><div class="slide-subtitle-left" onclick="Reveal.getPlugins().notes.open();">
+  <span class="session-span" data-session="8">8. Sitzung: </span><span>Ishiguro – Klara (1)</span>
+</div>
+
+<div class="left-bottom-div" style="width: 90%; background-color: var(--vl-brand)">
+<div class="title-panel">
+<p class="slide-title-left"><span class="slide-title-left--title">Mensch, Maschine, Cyborg<br></span><span class="slide-title-left--subtitle">KI aus transkultureller Perspektive</span></p>
+<p class="slide-title-left slide-title-left--author">Dr. habil. Joachim Harst<br>Allgemeine und Vergleichende Literaturwissenschaft<br>Universität des Saarlandes</p>
+</div></div></div>
+
+<!--Bildnachweis wird durch slide-img-js befüllt -->
+<div class="right-image-source"><a href="#" title="" target="_blank">Bildnachweis<i class="fas fa-external-link-alt link-icon"></i></a></div></div>
+</div>
+
+<aside class="notes"><ul>
+<li>Einführung des zweiten Seminarabschnitts: posthumanistische KI-Romane jenseits der einfachen Mensch/Maschine-Opposition; Blick auf GB/Japan, Asien (China) und Afrika (Nigeria); auch hier Rolle von Empathie, aber nicht mehr als Distinktionsmerkmal</li>
+<li>Einführung <em>Klara and the Sun</em>: Figurenkonstellation und Handlung – Erzählperspektive als Umkehrung der bisherigen Sicht: Beobachtung und Interpretation menschlichen Verhaltens<ul>
+<li>Ausgewählte Passagen: Begegnung Coffee Lady / … Guy; Beziehung Klara/Josie</li>
+</ul>
+</li>
+<li>Posthuman and unnatural narrative<ul>
+<li>Worauf zielt der Begriff „Posthuman narrative”? Differenz zu „unnatural narrative”?</li>
+<li>Verfremdung und Naturalisierung</li>
+</ul>
+</li>
+<li>Inwiefern liegt mit <em>Klara</em> eine „posthuman narrative” vor? Welche Strategien der Verfremdung und Naturalisierung werden eingesetzt? <ul>
+<li>Verfremdung: Sprachliche/formale Aspekte; Sonnenvergötterung; „algorithmic vision”/blackouts</li>
+<li>Naturalisierung: Beobachtung, Interpretation, Lernen und Entwicklung – Parallele zu menschlicher Entwicklung</li>
+</ul>
+</li>
+<li>Nächste Sitzung: ethische Perspektiven</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ishiguro-klara-cover" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Ishiguro – Klara (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Sitzungsfrage
+- ["] Was leistet eine nicht-menschliche Fokalisationsfigur in KI-Narrativen?
+## Gegenstände
+- Kazuo Ishiguro: *Klara and the Sun* (2021), Teil 1
+- Schlüsselbegriff: „posthuman narrative” (Podgajna 2026)
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Einführung des zweiten Seminarabschnitts: posthumanistische KI-Romane jenseits der einfachen Mensch/Maschine-Opposition; Blick auf GB/Japan, Asien (China) und Afrika (Nigeria)</li>
+<li>auch hier Rolle von Empathie, aber nicht mehr als Distinktionsmerkmal – Verschiebung der Perspektive durch AF als Fokalisationsfigur – Beobachtung, Interpretation, Nachahmung menschlichen Verhaltens = Empathie?</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ishiguro-klara-cover" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Ishiguro – Klara (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Figurenkonstellation Teil 1
+- Schauplatz: Geschäft
+- Figuren:
+	- Androiden/AFs
+	- Menschen (im Geschäft, außerhalb)
+- Rückschlüsse auf erzählte Welt?
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Androiden/AFs: Klara und Rosa; Individualität der AFs, Solidarität und Gruppenzugehörigkeit</li>
+<li>Menschen im Geschäft: Klara und Manager</li>
+<li>Josie, Mother und Klara – Klaras besondere Beziehung zu Josie, ihre Ablehnung anderer Interessentinnen/Glaube an ein Versprechen</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ishiguro-klara-cover" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Ishiguro – Klara (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Interpretation und Empathie
+- Interpretation menschlichen Verhaltens 
+	- Taxifahrer-Streit (21f.)
+	- Coffee-Cup-Lady und Raincoat Man (23ff.)
+- Imitation von Josies Gang (49–51)
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>„the more mysterious emotions”, 20</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="king-uncanny" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Ishiguro – Klara (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Ist Erzählen anthropozentrisch?
+- „natural narrative” (Fludernik)
+	- experientiality: Erzählen vermittelt Erfahrung
+	- Verstehen über menschliche Schemata („embodiedness”)
+	- „an anthropocentric bias” (52)
+- „unnatural narrative” (Alber, Richardson)
+	- Unmögliches, Antimimetisches
+	- Projektion menschlicher Erfahrung<br>ggf. als Leserreaktion
+	- nur über Differenz zu „natural narrative” gedacht
+
+<p class="source">Podgajna, P. (2026). „More Natural Than Unnatural?” <em>Journal of Narrative Theory</em>, 56(1), 50–73.</p>
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Ausgangspunkt ist Fluderniks natural narratology: Narrativität entsteht nicht durch Plot, sondern durch Erfahrung. Erfahrung wird über Schemata verständlich, die an den menschlichen Körper und menschliche Belange gebunden sind. <mark>Erinnerung: Hermeneutisches Grundproblem: Einfühlung. Nebenbemerkung: These, KI kann nicht erzählen.</mark></li>
+<li>Daraus folgt der „anthropocentric bias”: Erzähltexte sind strukturell auf ein menschliches Publikum hin angelegt und stellen Figuren und Ereignisse so dar, dass sie mit menschlicher Erfahrung vereinbar sind. Andere Erzählformen sind per se nicht möglich.</li>
+<li>Genau das macht posthumane Erzähler zum Problem. Bernaerts et al. (S. 52): solchen Figuren gegenüber kann die Projektion menschlicher Erfahrung „only be part of the reader&#39;s engagement with them” – sie ist möglich, aber nicht mehr gedeckt.</li>
+<li>Die unnatural narratology erkennt den bias an und macht ihn zum Gegenstand. Aber weil das Unnatürliche immer als Abweichung vom Menschlichen bestimmt wird, bleibt das Menschliche der Maßstab.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="king-uncanny" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Ishiguro – Klara (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+
+## „Posthuman narrative”
+- Unentscheidbarkeit des Status Mensch/Maschine: „hybrids”, „continuum rather than opposites” (51)
+- Spannung zwischen Verfremdung *und* Naturalisierung im Text [(Zitat)](#zitat-1)
+- Infragestellung eines anthropozentrischen Wertesystems
+- Problematik der Projektion bleibt bestehen
+
+<p class="source">Podgajna, P. (2026). „More Natural Than Unnatural?” <em>Journal of Narrative Theory</em>, 56(1), 50–73.</p>
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Posthuman narrative setzt anders an: nicht bei der Abweichung, sondern bei der Unentscheidbarkeit des Status. Spannung zwischen Verfremdung und Naturalisierung. </li>
+<li>Frage der Projektion bleibt bestehen. Erinnerung: Bewusstsein ist immer Interpretation = Empathie/Projektion!</li>
+<li>Anthropozentrismus als Wertfrage: Die Naturalisierung zieht den Leser in Klaras Menschlichkeit hinein, die Verfremdung hält ihn zugleich davon ab, diese Menschlichkeit als gegeben zu nehmen. Erst die Reibung beider erzeugt die Wertfrage – deshalb spricht Podgajna von einer „dialectic of empathy and defamiliarization“ (S. 68). Daraus folgt das „post-anthropocentric value system, one that no longer regards humans as ontologically privileged or exceptional beings“ (S. 69). Brücke zur Sitzung zu den ethischen Perspektiven.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" id="zitat-1" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="8">8. Sitzung: </span><span>Ishiguro – Klara (1)</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Dialektik von Empathie und Verfremdung
+
+<!-- begin::[@Podgajna-2026.md] -->
+- ["] In establishing mimetic illusion and emotional attachment with the readers, posthuman narrators demonstrate that, even in their unnaturalness and strangeness, they are always "caught in a dialectic of empathy and defamiliarization, the familiar and the strange, human and non-human experience" (Bernaerts et al. 75). #Quote
+<!-- end::[@Podgajna-2026.md] -->
+
+<p class="source">Podgajna, P. (2026). „More Natural Than Unnatural?” <em>Journal of Narrative Theory</em>, 56(1), 68.</p>
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Zitat aus der Conclusion, im Anschluss an Bernaerts et al. (75). Es ist Podgajnas Fazit und zugleich der Übergang von der Begriffsarbeit zur Textarbeit.</li>
+<li>„Dialektik“ heißt hier nicht, dass sich eine Seite durchsetzt, sondern dass der Leser beide zugleich halten muss: Klara ist Maschine und wird immer menschlicher. Die Spannung wird nicht aufgelöst.</li>
+<li>Anschluss an die Wertfrage: Weil diese Spannung nicht aufgelöst wird, lässt sich das Menschliche nicht mehr als selbstverständlich Höherwertiges setzen.</li>
+<li>Überleitung zu den Passagen aus Teil 1: Wo genau entsteht diese Dialektik im Text – in der Beobachtung, in der Sprache, in der Sonnenverehrung?</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ishiguro-klara-cover" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Ishiguro – Klara (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Verfremdung in *Klara*
+- Fokalisierung
+	- eingeschränktes Sichtfeld (wörtlich und übertragen)
+	- „algorithmic vision and computerized logic” (60; vgl. *Klara*, 30)
+	- fehlende Kontexte und Interpretationsnotwendigkeit
+- Sprache
+	- Großschreibung einzelner Dinge: „Red Shelves”, „Striped Sofa”
+	- Anrede einzelner Personen: „Manager”, „Mother”
+- Sonnenverehrung
+	- die Sonne als Gottheit
+	- „naïve defamiliarization” (Phelan, 61)
+
+<p class="source">Podgajna, P. (2026). More natural than unnatural? <em>Journal of Narrative Theory</em>, 56(1), 50–73.</p>
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Verfremdung heißt bei Podgajna nicht, dass etwas Fremdes gezeigt wird, sondern dass Bekanntes ungewohnt erscheint (Shklovsky, S. 58). Bei Klara ist es die Wahrnehmung selbst, die befremdet.</li>
+<li>Fokalisierung: Klara sieht nur, was in ihrem Blickfeld liegt, und ordnet es anders. Die Fahrt nach Morgan&#39;s Falls: die Landschaft zerfällt in „boxes”, die sich füllen, die Straße bricht ab. Das ist kein Defekt, das ist die Form ihres Sehens.</li>
+<li>Sprache: Die Großschreibung von „Red Shelves”, „Striped Sofa”, „Glass Display Trolley” verrät ihren übermäßigen emotionalen Einsatz für beliebige Gegenstände (S. 60).</li>
+<li>Sonnenverehrung: Klara ist solar betrieben, deshalb hält sie die Sonne für allmächtig und für fähig, Josie zu heilen. Für den Leser ist das kindlich, für Klara ist es logisch.</li>
+<li>Phelans „naïve defamiliarization” (S. 61): Klaras Deutung ist fehlerhaft, eröffnet dem Leser aber Einsichten, die ihm sonst nicht zugänglich wären. Das ist der Punkt, an dem Verfremdung produktiv wird.<ul>
+<li>Definition bei Podgajna, mit Caracciolo: „when a character&#39;s evaluation of a situation is perceived by the audience as faulty or limited but nevertheless manages to convey novel insights that would not be available to the audience otherwise“ (Caracciolo, „Child Minds“ 150).</li>
+<li>Drei Bedingungen, die zusammenkommen müssen: Der Leser muss (a) die Deutung als falsch oder begrenzt erkennen, (b) sie trotzdem ernst nehmen als Deutung einer Figur, (c) darin einen Erkenntnisgewinn sehen, den er ohne sie nicht hätte.</li>
+<li>Das erklärt die Hermeneutik, die der Text dem Leser aufbürdet: Weil Klara die Kontexte nicht liefert, muss der Leser ihre Fragmentwahrnehmung selbst einordnen – und dabei unterscheiden, was sie falsch sieht und was sie gerade deshalb präziser sieht als die Menschen.</li>
+<li>Anschluss an die Zuverlässigkeit: Phelan spricht von „faulty or limited“, nicht von „unreliable“ im strengen Sinn. Klara lügt nicht, sie täuscht sich – die Irrtümer sind strukturell, nicht moralisch.</li>
+<li>Beispiel für die Verbindung beider Aspekte: Die Schlägerei (S. 66). Klara beschreibt die Gesichter als „twisted into horrible shapes“, was den Vorgang verfremdet, und liefert zugleich eine präzise Emotionsdiagnose. Der Leser muss beides zugleich halten – genau die Dialektik von Empathie und Verfremdung.</li>
+<li>Konsequenz für die Diskussion: <mark>Die Frage ist nicht, ob Klara zuverlässig erzählt, sondern was ihre Fehldeutungen sichtbar machen.</mark> Das ist der Übergang zur nächsten Sitzung über ethische Perspektiven: Was sehen wir durch Klara, was sehen wir nur gegen sie?</li>
+</ul>
+</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ishiguro-klara-cover" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Ishiguro – Klara (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Naturalisierung in *Klara*
+- Kindheits-Frame
+	- Lernen wie ein Kind
+	- „coming of age”, „becoming” (62)
+- Beobachtung und Deutung
+	- Klara deutet menschliches Verhalten
+	- ihr Bericht von der Schlägerei (66)
+- Entwicklung
+	- Aufbau von Erfahrung und Affektivität
+	- „character-centered illusion” (Caracciolo, S. 65) ermöglicht Empathie
+
+<p class="source">Podgajna, P. (2026). More natural than unnatural? <em>Journal of Narrative Theory</em>, 56(1), 50–73.</p>
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Naturalisierung meint bei Podgajna, dass der Leser Unvertrautes mit bekannten Mustern erklärt (Culler, S. 62). Bei Klara läuft das über das Muster Kindheit.</li>
+<li>Kindheits-Frame: Klara lernt, fragt, staunt und entwickelt sich. Das aktiviert die „coming-of-age”-Bahn, die der Leser aus dem Entwicklungsroman kennt (S. 62).</li>
+<li>Beobachtung und Deutung: Klaras Blick auf die Menschen ist zugleich präzise und naiv. Die Schlägerei: „damage each other as much as possible”, „twisted into horrible shapes” – sie erkennt die Emotion und beschreibt sie zugleich als Befremdung.</li>
+<li>Entwicklung: Der Roman gibt dem Leser Einblick in Klaras wachsende Erfahrung und Affektivität. Diese „character-centered illusion” (Caracciolo, S. 65) macht Empathie möglich.</li>
+<li>Gegenbewegung nicht vergessen: Am Ende verweigert der Roman Klara menschliche Subjektivität – „It was inside those who loved her” (302, S. 67).</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ishiguro-klara-cover" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Ishiguro – Klara (1)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Die menschliche Welt durch Klaras Augen
+- Klaras Perspektive
+	- Verfremdung der menschlichen Gesellschaft 
+	- Ausblendung sozio-ökonomischer Zusammenhänge
+- Spurenlektüre der Leser:innen
+	- implizite Veränderungen gegenüber der Gegenwart
+	- Bsp. genetische Modifikationen und soziale Isolation von Kindern
+- „posthumane“ Gesellschaft im negativen Sinn
+	- Verlust des Menschlichen?
+	- deutlicher in den späteren Teilen
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Das ist der Punkt, an dem die Fokalisierung auf Klara mehr leistet als ein Erzählkunststück: Die Verfremdung trifft nicht nur die Erzählerin, sondern die Welt, die sie beschreibt. Weil Klara die Selbstverständlichkeiten ihrer Gesellschaft nicht kennt, erklärt sie sie auch nicht – und gerade dadurch werden sie sichtbar.</li>
+<li>Lesen Sie Klaras Berichte deshalb als Spuren: Was sie beiläufig erwähnt, ohne zu kommentieren, ist die Information. „Lifting”, die Rolle der AFs, die Abwesenheit von Kindern auf der Straße, die Sorge der Eltern um die Zukunft ihrer Kinder – all das steht im Text, aber ohne den Rahmen, den ein menschlicher Erzähler mitliefern würde.</li>
+<li>Der Roman verlangt damit eine doppelte Lektüre: Wir folgen Klaras Perspektive und rekonstruieren gleichzeitig das Bild einer Gesellschaft, die sie nicht einordnen kann. Das ist die hermeneutische Arbeit, die die fehlenden Kontexte dem Leser aufbürden.</li>
+<li>In den späteren Teilen wird deutlicher, wie tiefgreifend diese Veränderungen sind: die Kinder, die nicht mehr zur Schule gehen, die Familien, die ihre Kinder „liften” lassen, die Stadt, in der Klara am Ende auf dem Schrottplatz wartet. Die Gesellschaft ist nicht humaner geworden, sondern hat sich in einer Weise verändert, die den Menschen selbst zurücklässt.</li>
+<li>Das ist die Pointe, die zur nächsten Sitzung überleitet: „posthuman“ bezeichnet hier nicht nur eine Erzählweise, sondern einen Zustand der Welt – und der ist nicht befreiend, sondern im schlechten Sinn jenseits des Menschlichen. Podgajna liest die Erzählerinnen vor allem narratologisch; die Frage nach dem ethischen Preis dieser Gesellschaft bleibt bei ihr offen.</li>
+<li>Für die Diskussion: Wo genau sind die Spuren im Text, die Ihnen aufgefallen sind? Lassen Sie uns Beispiele zusammentragen – und fragen, was Klara gerade deshalb zeigt, weil sie es nicht versteht.</li>
+</ul>
+</aside></script></section></div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/obsidian-markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+
+    <script src="plugin/zoom/zoom.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script src="plugin/mermaid/mermaid.js"></script>
+    <script src="plugin/chart/chart.umd.js"></script>
+    <script src="plugin/chart/plugin.js"></script>
+    <script src="plugin/menu/menu.js"></script>
+    <script src="plugin/customcontrols/plugin.js"></script>
+
+    <script src="Resources/js/markers.js"></script>
+    <script src="Resources/js/slide-img-db.js"></script>
+    <script src="Resources/js/titles.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.KaTeX,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+            ],
+            allottedTime: "120",
+
+            katex: {
+                local: 'plugin/math/katex',
+                extensions: ["mhchem"],
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":false,"center":false,"transition":"slide","transitionSpeed":"default","width":1920,"height":1080,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+</body>
+</html>

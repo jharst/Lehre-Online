@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Boccaccio – Decamerone</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="dist/theme/white.css" id="theme" />
+    <link rel="stylesheet" href="plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="plugin/customcontrols/style.css">
+
+
+    <link rel="stylesheet" href="Resources/css/slides-tokens.css" />
+    <link rel="stylesheet" href="Resources/css/vl-slides.css" />
+
+    <script defer src="dist/fontawesome/all.min.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="decamerone-illumination" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-top-div" style="width: 55%; clip-path: none;"></div><div class="left-bottom-div" style="width: 65%"><div class="slide-subtitle-left" onclick="Reveal.getPlugins().notes.open();">
+  <span class="session-span" data-session="8">8. Sitzung: </span><span>Boccaccio – Decamerone</span>
+</div>
+
+<div class="left-bottom-div" style="width: 90%; background-color: var(--vl-brand)">
+<div class="title-panel">
+<p class="slide-title-left"><span class="slide-title-left--title">Lieben, Leben, Lesen<br></span><span class="slide-title-left--subtitle">Einführung in die vergleichende Literaturgeschichte</span></p>
+<p class="slide-title-left slide-title-left--author">Dr. habil. Joachim Harst<br>Allgemeine und Vergleichende Literaturwissenschaft<br>Universität des Saarlandes</p>
+</div></div></div>
+
+<!--Bildnachweis wird durch slide-img-js befüllt -->
+<div class="right-image-source"><a href="#" title="" target="_blank">Bildnachweis<i class="fas fa-external-link-alt link-icon"></i></a></div></div>
+</div>
+
+<aside class="notes"><ul>
+<li>Wir verlassen heute den deutschsprachigen Raum und gehen nach Italien, wo das Mittelalter früher endet als nördlich der Alpen. Das <em>Decamerone</em> ist um 1350 entstanden und gilt als <strong>Geburtsdokument der italienischen Renaissance</strong>.</li>
+<li>Der Titel meint wörtlich „Zehn-Tage-Werk”: zehn junge Leute erzählen zehn Tage lang je zehn Kurzgeschichten, nachdem sie aus dem pestverseuchten Florenz aufs Land geflohen sind. Die Rahmenhandlung ist also von der Seuche geprägt, die Novellen erzählen von einer Gegenwelt.<blockquote>
+<p>[!attention] slides noch nicht fertig (letzten drei)</p>
+</blockquote>
+</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" template="" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+## Einführung
+- Epoche: Renaissance
+- Philosophie/Weltbild: Humanismus
+- soziale Basis: Stadtentwicklung und Frühkapitalismus
+- weltliches und geistliches Wissen (Universität/Kloster)
+- Krise: die Pest 1348 in Europa
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Pestilence_spreading_1347-1351_europe.png" alt="Pest 1347-1351 in Europa" style="border: 3px solid #772F8B; border-radius: 5px; position: absolute; left: 50%; top: 2.5%; height: 95%; width: 50%; display: flex; flex-direction: column; align-items: start; justify-content: center; object-fit: fill">
+ 
+
+- ["] dieser Seuche fielen zwischen 1346 und 1353 schätzungsweise 25 Millionen Menschen zum Opfer – ein Drittel der damals auf dem Kontinent lebenden Bevölkerung (wikipedia.de, Art. Schwarzer Tod)<!-- .element: style="font-size: smaller; margin-top: 2em" class="quote-block" -->
+</div>
+
+<aside class="notes"><ul>
+<li>Zunächst Einführung in die Renaissance und grundlegende Begriffe. Drei Schritte: Renaissance und Humanismus als Epochenbegriffe, Stadt und Frühkapitalismus als deren soziale Basis, und die Pest von 1348 als Katastrophe, die diesen Aufbruch auslöst und gefährdet.</li>
+<li>Was bedeutet <strong>Renaissance</strong>? – Vorsicht beim Epochenbegriff: „Renaissance” ist ein Selbstdeutungsbegriff des 19. Jahrhunderts für eine Wiederentdeckung antiker Schriften und Wiedergeburt der Antike. Als literaturwissenschaftliche Einteilung ist er ein Notbehelf – die Zeitgenossen kannten sich nicht als „Renaissance”.</li>
+<li><strong>Humanismus</strong> meint nicht zuerst Weltlichkeit, sondern die Rückkehr zu den <em>studia humanitatis</em>, zu Grammatik, Rhetorik, Geschichte und Moralphilosophie an den Texten der Antike. Wichtiger Anfangspunkt für moderne Philologie. Rückbesinnung auf den Menschen als „Maß aller Dinge”. Für die Literatur folgt daraus: Sprache wird zum Gegenstand der Reflexion, und das Diesseits wird zum eigentlichen Ort der Fragen.</li>
+<li><strong>Urbanität:</strong> Die Stadt ist der Ort, an dem das geschieht. Florenz um 1300 hat vielleicht 100 000 Einwohner, ein Handelsnetz bis nach Brügge und Konstantinopel →  Kaufmännischer Geist, Bürgertum. (Wechselbriefe, doppelte Buchführung und eine Bürgerschicht, die rechnet, verhandelt und schreibt). Aber auch erste <strong>Universitäten</strong>: Die Stadt wird neben dem Kloster zum Zentrum weltlichen Wissens. Die <em>novella</em> ist die Erzählform, die dieser Welt entspricht: kurz, mobil, an einem Tag erzählbar, auf einen Handel oder eine List zugeschnitten.</li>
+<li>Das ist der „<strong>Frühkapitalismus</strong>”: ein kaufmännisches Bürgertum, das einen weltzugewandten, kalkulierenden Geist ausbildet, sich aber den Tugenden des Adels anzuschließen sucht. Dieser Widerspruch – Rechnen und Ritterlichkeit, Gewinn und Ehre – ist der Stoff der Novellen.</li>
+<li><strong>Krise der Pestepidemien:</strong> Schwerste Epidemie 1348 mit Epizentrum in Italien, aber regelmäßig wiederkehrend (wann?). Absoluter Einschnitt in die wirtschaftliche und soziale Entwicklung. Verbreitung über Handelsrouten / von den Küsten ins Binnenland. Die Seuche reist mit dem Handel – dieselbe Infrastruktur, die den Frühkapitalismus trägt, trägt auch den Erreger.</li>
+<li>Durchschnittlich stirbt etwa ein Drittel der Bevölkerung, in den Städten deutlich mehr: in Florenz rechnet man mit 40 bis 50 Prozent. Die sozialen Konsequenzen werden bei Boccaccio ausführlich beschrieben und wir kommen darauf noch zu sprechen: Aufhebung der sozialen und rechtlichen Ordnung, Krise der Religion, Infragestellung aller überlieferten Werte.</li>
+<li><strong>Vergleich mit Corona</strong>: Größenordnung, Stillstand sozialen Lebens, Versagen von Institutionen, moralisierende Deutungsversuche, traumatisierende Langzeitfolgen. Kontrast:  1348 fehlte die Ursachenkenntnis, und darum wurde die Deutung selbst zum Problem. Bei Corona war die Deutung umkämpft, die Ursachenkenntnis aber vorhanden. Das ist der Unterschied zwischen einer Krise der Ordnung und einer Krise des Wissens.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="tpl-pest" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Boccaccio – Decamerone</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Giovanni Boccaccio (1313–1375)
+- Boccaccio: Philosoph und Schriftsteller
+- das *Decamerone* als Reaktion auf die Pest: auf der Suche nach einer literarischen Grundlage für gesellschaftliche Ordnung
+- Genre: Novellensammlung
+- Liebesdiskurse: 
+	- Rahmengeschichte: philosophisch-ethisch
+	- Novellen: meist sinnlich-erotisch
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Boccaccio ist kein reiner Erzähler. Er war Kaufmannssohn, hat in Neapel Jura studiert, war Diplomat der Republik Florenz und hat lateinische Gelehrtenwerke verfasst: Genealogien der heidnischen Götter, eine Vita Dantes, eine Abhandlung über berühmte Frauen.</li>
+<li>Das <em>Decamerone</em> schreibt er auf Italienisch, für ein Publikum, das nicht Latein liest. Auch das ist Renaissance: die Volkssprache wird literaturfähig.</li>
+<li>Das Genre ist die Novellensammlung: kurze, pointierte Prosageschichten in einem Rahmen. Boccaccio gibt dem Genre seinen Namen und sein Modell, das bis ins 19. Jahrhundert wirkt – von Margarete von Navarra bis Goethe und Keller.</li>
+<li>Die Doppelstruktur des Liebesdiskurses ist der Kern der Sitzung: im Rahmen eine philosophisch-ethische Liebe, die Nächstenliebe und Maß, in den Novellen die sinnliche, oft ehebrecherische Leidenschaft. Die beiden Ebenen widersprechen sich nicht, sie prüfen einander.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="tpl-pest" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Boccaccio – Decamerone</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Decamerone: Struktur
+
+<div class="block">
+
+- Vorwort
+- Einführung
+- Rahmengeschichte: zehn junge Menschen verbringen zehn Tage auf dem Land und erzählen sich je zehn Kurzgeschichten
+	- König:in bestimmt Thema
+	- jedes Gruppenmitglied steuert eine Erzählung bei
+- Rückkehr in die Stadt, offener Schluss
+</div>
+
+ <!-- .element: class="fragment" data-fragment-index="1" -->
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="tpl-pest" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Boccaccio – Decamerone</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Decamerone: Vorwort
+- Anlass: die Liebe des Autors ([ZITAT 1](#Liebe))
+- explizite Wendung an Leserinnen ([ZITAT 2](#Wendung))
+- Hintergrund: die Pest als Problem
+	- Infragestellung von Werten und Gemeinschaft ([ZITAT 3](#Werte))
+	- Unerreichbarkeit Gottes ([ZITAT 4](#Unerreichbarkeit))
+	- Zerbrechen des ma. Weltbildes
+
+</div>
+</div>
+
+<aside class="notes"></aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="waterhouse-decameron" id="Liebe" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="block">
+
+
+## Vorwort: Die passionale Liebe des Autors
+
+<!-- begin::[Boccaccio – Decameron Rahmentext Zitate.md] -->
+- ["] Seit meiner frühen Jugend und bis auf den heutigen Tag bin ich nämlich in hoher und edler Liebe entbrannt \[…\]; obwohl ich bei denen, die einsichtig waren und die davon erfuhren, gelobt und geschätzt wurde, so hat mich nichtsdestoweniger jene Liebe großes Leid erdulden lassen, gewiss nicht wegen der Grausamkeit der geliebten Frau, sondern wegen der von einem unbezähmbaren Begehren in meinem Inneren entzündeten übermäßigen Glut, die mich oftmals, weil ich um ihretwillen an keiner Grenze befriedigt innehalten konnte, mehr Pein als nötig fühlen ließ. #Liebe (23)
+<!-- end::[Boccaccio – Decameron Rahmentext Zitate.md] -->
+
+
+</div>
+
+<!-- .element: style="background: #DFE1E175; border-radius: 5px; padding: 15px" -->
+
+<div class="right-image-source"><a href="#" title="" target="_blank">Quelle<i class="fas fa-external-link-alt link-icon"></i></a></div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="waterhouse-decameron" id="Wendung" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="block">
+
+
+## Prolog: Wendung an Leserinnen
+
+<!-- begin::[Boccaccio – Decameron Rahmentext Zitate.md] -->
+- ["] Damit nun durch mich ein Unrecht der Fortuna, die denen, die am schwächsten sind, wie wir es an den zarten Frauen sehen, die geringste Unterstützung zugestanden hat, teilweise wieder gutgemacht werden kann, werde ich als Hilfe und Zuflucht für die Frauen, die lieben \[…\]  hundert Novellen oder Fabeln oder Parabeln oder Geschichten erzählen, wie wir sie auch immer bezeichnen wollen; (25) #Liebe 
+<!-- end::[Boccaccio – Decameron Rahmentext Zitate.md] -->
+
+
+</div>
+
+<!-- .element: style="background: #DFE1E175; border-radius: 5px; padding: 15px" -->
+
+<div class="right-image-source"><a href="#" title="" target="_blank">Quelle<i class="fas fa-external-link-alt link-icon"></i></a></div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="waterhouse-decameron" id="Werte" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="block">
+
+
+## Einführung: Pest als Infragestellung von Werten
+
+<!-- begin::[Boccaccio – Decameron Rahmentext Zitate.md] -->
+- ["] Die Plage hatte Männer und Frauen im Innersten derart verstört, dass der Bruder den Bruder, der Onkel den Neffen, die Schwester den Bruder und häufig die Ehefrau ihren Mann im Stich ließ; und schlimmer noch und fast nicht zu glauben ist es, dass Väter und Mütter davor zurückschreckten, ihre Kinder, als wären sie nicht von ihnen, aufzusuchen und ihnen zu helfen. (I, 27)
+<!-- end::[Boccaccio – Decameron Rahmentext Zitate.md] -->
+
+
+</div>
+
+<!-- .element: style="background: #DFE1E175; border-radius: 5px; padding: 15px" -->
+
+<div class="right-image-source"><a href="#" title="" target="_blank">Quelle<i class="fas fa-external-link-alt link-icon"></i></a></div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" id="Unerreichbarkeit" data-img-id="waterhouse-decameron" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="block">
+
+
+## Einführung: Unerreichbarkeit Gottes
+
+<!-- begin::[Boccaccio – Decameron Rahmentext Zitate.md] -->
+- ["] diese \[die Pest\] war durch eine Konstellation der Himmelskörper entstanden oder aus Gottes gerechtem Zorn als Strafe für unsere schändlichen Taten über die Sterblichen verhängt worden; sie war einige Jahre zuvor im Osten ausgebrochen und hatte sich \[…\] gen Westen ausgebreitet. Auch Florenz schützten weder Vernunft noch menschliche Vorsichtsmaßnahmen; so hatten die Amtsträger verfügt, Unrat und Abfälle zu beseitigen, Kranken den Zutritt in die Stadt zu verweigern, sowie eine Fülle von Ratschlägen zur Erhaltung der Gesundheit erteilt; es halfen auch nicht die nicht nur einmal, sondern wiederholt vorgebrachten Bittgebete, die in öffentlichen Prozessionen oder in anderen Form von frommen Personen an den Herrgott gerichtet wurden. (I, 8f.)
+<!-- end::[Boccaccio – Decameron Rahmentext Zitate.md] -->
+
+
+</div>
+
+<!-- .element: style="background: #DFE1E175; border-radius: 5px; padding: 15px" -->
+
+<div class="right-image-source"><a href="#" title="" target="_blank">Quelle<i class="fas fa-external-link-alt link-icon"></i></a></div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="decamerone-illumination" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Boccaccio – Decamerone</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Decamerone: Rahmenerzählung
+- poetische Gegengesellschaft der Liebe (vgl. I, 78ff.)
+	- maßvolles Vergnügen
+	- Nächstenliebe
+	- selbstgegebene Gesetze
+	- Kunstgenuss und Ordnung
+	- christliche Tugend und irdische Sinnlichkeit
+- poetische Utopie
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>In der Einleitung entwirft Pampinea einen Tagesablauf: Aufstehen zur Morgenstunde, Gang in den Garten, Essen in der Kühle, Ruhe in der Mittagshitze, Erzählen am Nachmittag, Tanz und Gesang am Abend, frühes Schlafen.</li>
+<li>Das Vergnügen ist dosiert, weil es sonst von der Stadt nicht mehr zu unterscheiden wäre, in der die Pest auch die Zügel gelöst hat. Maß ist die Grenze zwischen Genuss und Zuchtlosigkeit.</li>
+<li>Die <strong>selbstgegebenen Gesetze</strong> sind das eigentliche Experiment. Jeden Tag krönt die Gruppe eine Königin oder einen König, der das Tagesthema bestimmt und über die Ordnung wacht. Eine Ordnung, die nicht von Gott, Kaiser oder Stadt gestiftet wird, sondern von den Mitgliedern selbst.</li>
+<li>Das ist der politische Kern. Wenn Menschen sich eine begehbare Ordnung geben können, ist die mittelalterliche Ordnung nicht naturgegeben, sondern ersetzbar. Boccaccio führt das im Kleinen vor, und die Novellen prüfen es im Großen.</li>
+<li><strong>Nächstenliebe</strong> ist ein Wortspiel. Im Prolog begründet Boccaccio sein Buch mit <em>carità</em>, der Liebe, die er den Leidenden schuldet, weil er selbst durch Liebe gelitten hat. <em>Caritas</em> heißt bei ihm also nicht mehr nur Gottesliebe, sondern tätige Zuwendung von Mensch zu Mensch. Diese Liebe ist das Fundament der Gruppe.</li>
+<li>Christliche Tugend und irdische Sinnlichkeit stehen nicht in Harmonie, sondern in einer Spannung, die der Rahmen austrägt und entschärft. Die Mitglieder sind unverheiratet, die Liebe zwischen ihnen bleibt unausgesprochen, das Begehren wird in die Novellen verschoben.</li>
+<li><strong>Die Sittsamkeit des Rahmens ist die Lizenz für die Novellen. Je ordentlicher die Erzähler, desto freier die Geschichten.</strong> </li>
+<li>Kunstgenuss und Ordnung hängen zusammen: Gesang, Tanz, Instrumentenspiel und vor allem das Erzählen strukturieren den Tag. Das Erzählen ist die Tätigkeit, mit der die Gruppe sich ihre Ordnung gibt und zugleich ihren Trost findet – die Kunst leistet dasselbe wie die Nächstenliebe, nur mit anderen Mitteln.</li>
+<li>Auch das Tagesthema ist eine ästhetische Setzung mit sozialer Wirkung: Wer das Thema bestimmt, bestimmt, was gesagt werden darf.</li>
+<li>Poetische Utopie heißt nicht Dauerlösung, sondern Probe. Die Gruppe existiert vierzehn Tage, die Figuren sind Idealtypen, Zufall und Pest sind programmatisch ausgeschlossen.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="decamerone-illumination" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Boccaccio – Decamerone</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Decamerone: Die Novellen
+- Kontrast zur sittlichen Rahmenhandlung: schwankhafte Liebes- und Ehebruchsgeschichten
+- Zerbrechen der alten Ordnung: religiös, sozial, sprachlich
+- Frage nach der Natur des Menschen („Naturrecht”) vs. kanonisches Eherecht [(Zitat)](#naturrecht)
+- Suche nach neuer Ordnung: Erprobung diesseitiger Normen statt Klage; die Novellensammlung als Laboratorium
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Zerbrechen der alten Ordnung (Hauptursache: Pest): <ul>
+<li>Unerreichbarkeit Gottes</li>
+<li>Infragestellung menschlicher Werte</li>
+<li>sprachliche Diversifikation (Volkssprache statt Latein)</li>
+</ul>
+</li>
+<li>Frage nach der Natur des Menschen (abgesehen von Konventionen) und einem dieser Natur entsprechenden Naturrecht – vs. kanonisches Recht</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" id="naturrecht" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="8">8. Sitzung: </span><span>Boccaccio – Decamerone</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Naturrecht vs. kanonisches Recht
+- ["] Boccaccio konfrontiert in seinen Novellen den kanonischen ehelichen Verhaltenskodex, zu dem maßgeblich das Gebot der Treue und die Inkriminierung von Wollust zählt, mit zahlreichen Erzählungen seiner lustvollen und zudem häufig straflos bleibenden Überschreitung. Daraus ergibt sich der grundsätzliche Eindruck, dass Boccaccio den Einschränkungen des kanonischen Rechts ein »Naturrecht« gegenüberstelle, das die Erfüllung körperlicher Bedürfnisse legitimiere.
+<p class="source">B. Nickel: Chaos in der Liebeswelt. Das sechste Gebot und die italienische Renaissancenovelle. <em>Zeitsprünge</em> 2019, 44.</p>
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="decamerone-illumination" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Boccaccio – Decamerone</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## III/5: Rhetorik und Liebeskunst
+- Tagesthema: Durch Klugheit erlangen, was man begehrt
+- *senex amans*
+- Tauschlogik, Geiz und List
+- Rhetorik und Kunst der Liebe (vgl. Ovid: *Ars amatoria* und Andreas Capellanus: *De amore*)
+	- Liebestod und Mitleid als moralischer Druck 
+	- Stellvertretung und Begehren
+	- Selbstrechtfertigung der Frau
+- das Verbot als paradoxe Bedingung
+- Grenzen der weiblichen Selbstbestimmung
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Novelle III,5</li>
+<li>Erzählerin: Elisa; Tagesthema: durch Klugheit erlangen, was man begehrt</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="decamerone-illumination" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Boccaccio – Decamerone</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## VI/7: Gesetz und Liebe
+- Tagesthema: Geistesgegenwart und sprachlicher Witz
+- Gesetz und (uneheliche) Liebe
+- notwendiges Geständnis
+- Plädoyer der Angeklagten – bestreitet Legitimität des Gesetzes:
+	- das Gesetz ist nicht gleich für alle
+	- es fehlt die Zustimmung der Frauen
+	- Begründung für Einschränkung weiblicher Lust fehlt (Rationalität, Ökonomie)
+- Freispruch der Angeklagten, Änderung des Stadtrechts
+- der betrogene Ehemann als der eigentlich Lächerliche
+- Grenzen der weiblichen Selbstbestimmung
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Novelle VI,7</li>
+<li>die Liebe Lazzarinos wird als Nächstenliebe gefasst: „der sie ebenso sehr liebte wie sich selbst”</li>
+<li>Grenze der Emanzipation: Filippa argumentiert mit dem Verfügungsrecht des Mannes und dem Überschuss ihres Lustpotentials, nicht mit Liebe</li>
+<li>kollektive Dimension: sie vertritt die Interessen aller Frauen von Prato</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="decamerone-illumination" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> Boccaccio – Decamerone</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Naturrecht und neue Ordnung: III, 5 und VI, 7
+- gemeinsam: Ehebruch nicht getadelt, sondern aus dem Naturrecht legitimiert
+	- Legitimationsmuster: Altersunterschied, Unvermögen des Mannes, Gelegenheit, Jugend
+	- das misogyne Klischee der weiblicher Unersättlichkeit wird ins Positive gewendet
+- Unterschied: öffentlich/juridisch (VI, 7 > Gesetzesänderung) vs. privat/ökonomisch (III, 5 > folgenloser Einzelfall)
+	- dort Gesetzesänderung, hier folgenloser Einzelfall
+- Ergebnis: die Novellen prüfen, welche Normen der menschlichen Natur gemäß sind
+	- Moral verpflichtet nur, wo sie naturgemäß ist
+	- Grenze: die männliche Ordnung bleibt im Kern bestehen
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="8">8. Sitzung: </span><span>Boccaccio – Decamerone</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Natur des Menschen
+- ["] Die Größe Boccaccios besteht darin, dass er der christlichen Praxis widersteht, über die menschlichen Triebe nur schlecht, als Ursache von Sünde, zu reden; zu wiederholen, dass nur der gut sei und richtig handle, der strikt unterdrückt, was ihn von Natur aus bewegt. Boccaccio geht demgegenüber ein riskantes moralisches Wagnis ein. Seine Geschichten gehen der Frage nach, was der Mensch ist, bevor Glaube, Recht und Brauch ihm eine zweite Natur angepasst haben.
+<p class="source">W. Wehle, »Boccaccios Decameron oder die Kunst des Lebens«, in: <em>Höhepunkte des mittelalterlichen Erzählens.</em>, Heidelberg 2016, S. 207-223, hier S. 214 ff.</p>
+</div>
+</div></script></section></div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/obsidian-markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+
+    <script src="plugin/zoom/zoom.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script src="plugin/mermaid/mermaid.js"></script>
+    <script src="plugin/chart/chart.umd.js"></script>
+    <script src="plugin/chart/plugin.js"></script>
+    <script src="plugin/menu/menu.js"></script>
+    <script src="plugin/customcontrols/plugin.js"></script>
+
+    <script src="Resources/js/markers.js"></script>
+    <script src="Resources/js/slide-img-db.js"></script>
+    <script src="Resources/js/titles.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.KaTeX,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+            ],
+            allottedTime: "120",
+
+            katex: {
+                local: 'plugin/math/katex',
+                extensions: ["mhchem"],
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":false,"center":false,"transition":"slide","transitionSpeed":"default","width":1920,"height":1080,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+</body>
+</html>
