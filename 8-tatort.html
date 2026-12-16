@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>De Santis – Die Fakultät (2)</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="dist/theme/white.css" id="theme" />
+    <link rel="stylesheet" href="plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="plugin/customcontrols/style.css">
+
+
+    <link rel="stylesheet" href="Resources/css/slides-tokens.css" />
+    <link rel="stylesheet" href="Resources/css/vl-slides.css" />
+
+    <script defer src="dist/fontawesome/all.min.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="de-santis-filosofia" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-top-div" style="width: 55%; clip-path: none;"></div><div class="left-bottom-div" style="width: 65%"><div class="slide-subtitle-left" onclick="Reveal.getPlugins().notes.open();">
+  <span class="session-span" data-session="8">8. Sitzung: </span><span>De Santis – Die Fakultät (2)</span>
+</div>
+
+<div class="left-bottom-div" style="width: 90%; background-color: var(--vl-brand)">
+<div class="title-panel">
+<p class="slide-title-left"><span class="slide-title-left--title">Tatort Campus<br></span><span class="slide-title-left--subtitle">Detektivisches Wissen<br>zwischen Nord und Süd</span></p>
+<p class="slide-title-left slide-title-left--author">Dr. habil. Joachim Harst<br>Allgemeine und Vergleichende Literaturwissenschaft<br>Universität des Saarlandes</p>
+</div></div></div>
+
+<!--Bildnachweis wird durch slide-img-js befüllt -->
+<div class="right-image-source"><a href="#" title="" target="_blank">Bildnachweis<i class="fas fa-external-link-alt link-icon"></i></a></div></div>
+</div>
+
+<aside class="notes"><p>Gliederung</p>
+<ul>
+<li>Impulsreferat zur Figur des Privatdetektivs Trejo – Indizien und Museum</li>
+<li>Input: Border Knowledge (Mignolo) und Heterotopie (Foucault) – <ul>
+<li>Bezug auf a) den vierten Stock und </li>
+<li>b) den Keller – Schauplatz des Tribunals – Tunnel und Kolonialgeschichte</li>
+</ul>
+</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ortelius-typus" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container curtain">
+
+<div class="left-bottom-div curtain-left"></div>
+<div class="right-bottom-div curtain-right"></div>
+
+<div class="curtain-body">
+
+## Mignolo: Der Schnitt
+- Nullpunkt: Beobachter besetzt eine Position außerhalb
+- Linie von Tordesillas 1494: diesseits / jenseits
+- Unterscheidung anthropos / humanitas
+- Vitoria: Gleichheit vor dem Völkerrecht, Ungleichheit an Vernunft und Reife
+- [>] binäre Differenz ordnet Welt, Menschen und Wissen
+- [>] Schnitt, der von einem hypostasierten Nullpunkt aus gezogen wird
+
+
+</div>
+
+<p class="curtain-right--title"><span class="session-span" data-session="8">8. Sitzung: </span><span>De Santis – Die Fakultät (2)</span></p>
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Mignolo beschreibt die koloniale Ordnung nicht als Inhalt, sondern als Geste: Es wird eine Differenz gesetzt, und diese Differenz ordnet die Welt.</li>
+<li>Der Nullpunkt ist die Position, von der aus geschnitten wird – ein Beobachter, der sich außerhalb der Ordnung stellt, die er herstellt.</li>
+<li>Die Linie von Tordesillas 1494 ist das Musterbeispiel: eine abstrakte Linie teilt die Welt in ein Diesseits und ein Jenseits, das eine gehört den einen, das andere den anderen.</li>
+<li>Auf die Menschen übertragen: humanitas und anthropos. Die einen gelten als voll menschlich und wissensberechtigt, die anderen als weniger menschlich und weniger rational.</li>
+<li>Begründung bei Francisco de Vitoria (16. Jh., S. 7): Im Natur- und Völkerrecht (ius gentium) sind alle Menschen gleich – doch daraus folgt keine Gleichheit des Wissens. Die Kolonisatoren gelten als vernünftiger und reifer, die Indianer als unmündig und erziehungsbedürftig. Juridische Gleichheit und epistemische Hierarchie stehen nebeneinander.</li>
+<li>Das ist der Trick des Nullpunkts: Er behauptet Gleichheit und zieht im selben Argument eine Linie, die die einen zu Erziehern und die anderen zu Beobachteten macht.</li>
+<li>Wichtig für den Anschluss: Der Schnitt ist ein Akt. Er braucht einen Ort, von dem aus er vollzogen wird – das ist Tordesillas.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="ortelius-typus" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container curtain">
+
+<div class="left-bottom-div curtain-left"></div>
+<div class="right-bottom-div curtain-right"></div>
+
+<div class="curtain-body">
+
+## Foucault: Der Ort
+- Heterotopie: Ort außerhalb der alltäglichen Lebenswelt
+- dort werden die Regeln der Ordnung vollzogen – und sichtbar
+- ohne den Ort funktioniert die Unterscheidung nicht (Gefängnis: drinnen/draußen)
+- Andersheit: der Gegenort zeigt die Ordnung gerade im Unterschied
+- Beispiele: Spiegel [(Zitat)](#zitat-1), Gefängnis, Museum, Kolonie
+- [>] Die Unterscheidung wird im Ort produziert, nicht nur abgebildet
+
+
+</div>
+
+<p class="curtain-right--title"><span class="session-span" data-session="8">8. Sitzung: </span><span>De Santis – Die Fakultät (2)</span></p>
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Foucaults Frage ist nicht, wer schneidet, sondern wo der Schnitt stattfindet.</li>
+<li>Die Heterotopie ist ein Ort außerhalb der alltäglichen Lebenswelt. An ihm werden die Regeln der Ordnung vollzogen – und weil er außerhalb liegt, werden sie dort sichtbar.</li>
+<li>Das Gefängnis als Beispiel: Es produziert die Unterscheidung von drinnen und draußen, von normal und abweichend. Ohne das Gefängnis gäbe es diese Unterscheidung nicht in dieser Form.</li>
+<li>Die Ordnung wird also nicht abgebildet, sondern im Ort hergestellt.</li>
+<li>Das „Sichtbarmachen&quot; geschieht oft gerade in der Andersheit: Der Gegenort zeigt die Regeln, indem er anders ist.</li>
+<li>Zusammen mit Mignolo: Der Schnitt braucht einen Ort, an dem er vollzogen wird – und der Ort ist es, der den Schnitt als Regel der Ordnung in Kraft setzt.</li>
+<li>Zu den Beispielen:<ul>
+<li>Spiegel (321): zugleich Utopie und Heterotopie – ich sehe mich dort, wo ich nicht bin, und werde durch diesen Blick auf mich selbst zurückverwiesen (eigene Folie).</li>
+<li>Gefängnis (321): Abweichungsheterotopie – ein Ort für die, die von der Norm abweichen; er erzeugt die Unterscheidung von drinnen und draußen.</li>
+<li>Museum (324): Heterochronie der Akkumulation – es sammelt Zeit an einem Ort und stellt sie still; der Besucher bewegt sich durch Jahrhunderte.</li>
+<li>Kolonie (326): kompensatorische Heterotopie – ein vollkommen geordneter Raum, bei den Jesuiten durch das Kreuz im Raster des Raums; hier berühren sich Foucault und Mignolo.</li>
+</ul>
+</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" id="zitat-1" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="quote-bg"><p class="quote-bg-title"><span class="session-span" data-session="8">8. Sitzung: </span><span>De Santis – Die Fakultät (2)</span></p></div>
+
+
+<div class="" style="padding: 20px; box-sizing: border-box; position: absolute; left: 10%; top: 10%; height: 80%; width: 80%; display: flex; flex-direction: column; align-items: start; justify-content: center" align="center">
+
+
+## Der Spiegel als Utopie und Heterotopie
+- ["] Denn der Spiegel ist eine Utopie, weil er ein Ort ohne Ort ist. Im Spiegel sehe ich mich dort, wo ich nicht bin, in einem irrealen Raum, der virtuell hinter der Oberfläche des Spiegels liegt. \[…\] Aber zugleich handelt es sich um eine Heterotopie, insofern der Spiegel wirklich existiert und gewissermaßen eine Rückwirkung auf den Ort ausübt, an dem ich mich befinde. Durch den Spiegel entdecke ich, dass ich nicht an dem Ort bin, an dem ich bin, da ich mich dort drüben sehe. Durch diesen Blick, der gleichsam tief aus dem virtuellen Raum hinter dem Spiegel zu mir dringt, kehre ich zu mir selbst zurück, richte meinen Blick wieder auf mich selbst und sehe mich nun wieder dort, wo ich bin. Der Spiegel funktioniert als Heterotopie, weil er den Ort, an dem ich bin, während ich mich im Spiegel betrachte, absolut real in Verbindung mit dem gesamten umgebenden Raum und zugleich absolut irreal wiedergibt, weil dieser Ort nur über den virtuellen Punkt jenseits des Spiegels wahrgenommen werden kann. (321)
+<p class="source">Foucault, M. (2006). Von anderen Räumen. In J. Dünne & S. Günzel (Eds.), <em>Raumtheorie</em> (pp. 317–329). Suhrkamp.</p>
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Der Spiegel ist Foucaults erstes und anschaulichstes Beispiel, weil er beide Begriffe zugleich zeigt.</li>
+<li>Utopisch ist der Spiegel, weil er einen Ort ohne Ort öffnet: Ich sehe mich dort, wo ich nicht bin.</li>
+<li>Heterotopisch ist er, weil er tatsächlich existiert und auf den Ort zurückwirkt, an dem ich stehe. Ich entdecke, dass ich nicht dort bin, wo ich zu sein scheine.</li>
+<li>Die Bewegung ist doppelt: weg von mir, hin zu mir. Foucault nennt das eine Rückkehr zu sich selbst – der Spiegel macht mich sichtbar und stellt mich zugleich in Frage.</li>
+<li>Für den Roman wichtig: Das ist die Struktur jeder Lektüre in de Santis. Esteban sieht sein eigenes Tun im Manuskript Broccas gespiegelt – er liest sich selbst als Figur.</li>
+</ul>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="_notes:_" data-markdown><script type="text/template"><!-- .slide: class="has-light-background drop" data-img-id="de-santis-filosofia" data-background-color="lightgrey" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 1080px; width: 1920px; min-height: 1080px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="container">
+<div class="right-bottom-div" style="width: 60%;"><p class="right-title-text"><span class="session-span" data-session="8">8. Sitzung: </span><span> De Santis – Die Fakultät (2)</span></p>
+<div class="right-top-div">
+</div>
+<div class="right-image-source"><a href="#" title="" target="_blank">QUELLE<i class="fas fa-external-link-alt link-icon"></i></a></div></div></div>
+
+<div class="" style="padding: 5px; box-sizing: border-box; position: absolute; left: 1%; top: 1%; height: 100%; width: 43%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+## Anwendung: Vierter Stock und Keller
+<div class="block">
+
+- vierter Stock: Archiv, in dem die Regeln des Wissens gelten (Zugang, Schlüssel, Hierarchie)
+- Keller: Tribunal, in dem die Universität ihre Regeln vollzieht
+- beide: Orte außerhalb der alltäglichen Universität
+- [>] Die Universität zeigt ihre Ordnung an ihren Rändern
+- [>] der Roman nutzt diese Orte, um die Wissensordnung der Universität zu subvertieren 
+</div>
+
+ <!-- .element: class="fragment" data-fragment-index="1" -->
+
+
+</div>
+</div>
+
+<aside class="notes"><ul>
+<li>Kurz die Anwendung, ohne die Analyse vorwegzunehmen – die Textarbeit folgt im Gespräch.</li>
+<li>Vierter Stock: Dort gelten die Regeln des Wissens in reiner Form. Wer Zugang hat, entscheidet über Quellen; wer keine Erlaubnis hat, kommt nicht hin. Das Archiv ist der Ort, an dem die Unterscheidung von Wissenden und Nichtwissenden vollzogen wird.</li>
+<li>Keller: Das Tribunal ist der Ort, an dem die Universität ihre eigenen Regeln vollzieht – ein Gericht unterhalb der Institution, das über ihre Mitglieder richtet.</li>
+<li>Beide sind Randorte, an denen die Ordnung der Universität gilt und sichtbar wird – zunächst also nicht ihr Gegenteil, sondern ihre Wahrheit.</li>
+<li>Der Roman geht einen Schritt weiter: Er nutzt diese Orte, um die Wissensordnung zu unterlaufen. Das Tribunal richtet über die, die richten; das Archiv verschluckt seine Benutzer; die Universität versinkt am Ende.</li>
+<li>Der Tunnel als Verbindung nach außen: Hier kommt die koloniale Geschichte ins Spiel, die die Universität nicht erzählt.</li>
+<li>Wichtig für den Unterschied: Foucault beschreibt das Sichtbarmachen der Ordnung, nicht ihre Umkehrung. Die Subversion ist die Leistung des Romans – de Santis spielt die Möglichkeit aus, die bei Foucault angelegt, aber nicht ausgeführt ist.</li>
+<li>Frage an das Plenum: Wo im Roman wird die Unterscheidung von drinnen und draußen, von Wissenden und Ausgeschlossenen tatsächlich vollzogen – und wo kippt sie?</li>
+</ul>
+</aside></script></section></div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/obsidian-markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+
+    <script src="plugin/zoom/zoom.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script src="plugin/mermaid/mermaid.js"></script>
+    <script src="plugin/chart/chart.umd.js"></script>
+    <script src="plugin/chart/plugin.js"></script>
+    <script src="plugin/menu/menu.js"></script>
+    <script src="plugin/customcontrols/plugin.js"></script>
+
+    <script src="Resources/js/markers.js"></script>
+    <script src="Resources/js/slide-img-db.js"></script>
+    <script src="Resources/js/titles.js"></script>
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.KaTeX,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+            ],
+            allottedTime: "120",
+
+            katex: {
+                local: 'plugin/math/katex',
+                extensions: ["mhchem"],
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":false,"center":false,"transition":"slide","transitionSpeed":"default","width":1920,"height":1080,"margin":0.04}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+</body>
+</html>
