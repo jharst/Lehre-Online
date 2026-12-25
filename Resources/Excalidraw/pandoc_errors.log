@@ -1,0 +1,3 @@
+⚠️ ⚠️ ⚠️
+=========
+pandoc /Users/harst/sciebo/Notes/Excalidraw/Drawing 2026-01-15 17.18.21.excalidraw.md -o /Users/harst/sciebo/Notes/Excalidraw/Drawing 2026-01-15 17.18.21.excalidraw.docx --metadata lang=de-DE --lua-filter=highlight.lua --citeproc --resource-path=/Users/harst/sciebo/Notes/Excalidraw/ --resource-path=/Users/harst/sciebo/Notes/Excalidraw/Resources --resource-path=/Users/harst/sciebo/Notes --bibliography /Users/harst/Dropbox/Bücher/Ehebruch/BibDesk/Universalbibliographie.bib --csl /Users/harst/sciebo/Backup/Alfred/Alfred.alfredpreferences/workflows/user.workflow.189E8349-92D9-4C50-8632-867C3A94F239/citation-styles/chicago-author-date-de.csl --metadata link-citations=false --metadata link-bibliography=false
